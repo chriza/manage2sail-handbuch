@@ -80,10 +80,30 @@ Das brauchst du, wenn eine Zahlung falsch verbucht ist oder ein Team seine bezah
 Die Rechnung bleibt erhalten und steht wieder auf **Nicht bezahlt**.
 
 !!! warning "Nicht verwechseln"
-    - **Zurückzahlen** ist dafür der falsche Weg. Damit legt manage2sail zusätzliche Bestellungen mit Gegenbuchung an.
+    - **Zurückzahlen** ist dafür der falsche Weg. Es ist für Teams gedacht, die ihre [bezahlte Meldung ändern](#bezahlte-meldung-andern-lassen) möchten.
     - Bei unbezahlten Rechnungen gibt es auch in der Zeile der **Rechnung** ein **Löschen**. Das betrifft die Rechnung, nicht die Zahlung.
 
 Geld fließt beim Löschen nicht. Eine Erstattung überweist der Verein selbst.
+
+## Bezahlte Meldung ändern lassen
+
+Ist eine Meldung bezahlt, kann das Team manches nicht mehr selbst ändern:
+
+- Crewmitglieder hinzufügen, wenn das Meldegeld von der Anzahl der Crewmitglieder abhängt
+- Regatta-Artikel nachbestellen, auch wenn sie kostenlos sind
+
+Dafür gibt es **Zurückzahlen**:
+
+1. Öffne in der Meldung den Reiter **Rechnungen**.
+2. Klicke bei der bezahlten Rechnung auf **Zurückzahlen**.
+3. Sage dem Team Bescheid, dass es die Meldung jetzt ändern kann.
+
+manage2sail schreibt dem Team den bisher bezahlten Betrag gut, und das Meldegeld gilt wieder als unbezahlt. Nach der Änderung zahlt das Team nur noch die Differenz.
+
+!!! note "Es fließt kein Geld zurück"
+    Trotz des Namens überweist manage2sail nichts. Für die Buchhaltung entstehen zwei weitere Bestellungen, eine davon mit negativem Betrag. Das ist richtig so.
+
+Möchte das Team nicht ändern, sondern die Meldung zurücknehmen, [lösche stattdessen die Zahlung](#zahlung-loschen).
 
 ## Meldung selbst erfassen
 

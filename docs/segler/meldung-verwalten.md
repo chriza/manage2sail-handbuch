@@ -53,7 +53,14 @@ Zu diesen Aufgaben gibt es kurze Videos des DSV auf YouTube:
 
 ## Etwas lässt sich nicht mehr ändern
 
-Wende dich an den veranstaltenden Verein. Er kann Meldungen beim Check-in bearbeiten.
+Ist deine Meldung schon bezahlt, kannst du manches nicht mehr selbst ändern:
+
+- Crewmitglieder hinzufügen, wenn das Meldegeld von der Anzahl der Crewmitglieder abhängt
+- Artikel nachbestellen, leider auch kostenlose
+
+Bitte den Verein, die Meldung dafür freizugeben. Er nutzt im Check-in die Funktion [Zurückzahlen](../veranstalter/check-in.md#bezahlte-meldung-andern-lassen). Dein bezahlter Betrag wird dir gutgeschrieben, und nach der Änderung zahlst du nur die Differenz.
+
+Bei allem anderen wende dich ebenfalls an den Verein. Er kann Meldungen beim Check-in bearbeiten.
 
 ## Check-in vorbereiten
 

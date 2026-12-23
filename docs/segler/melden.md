@@ -86,7 +86,7 @@ Nach der Bestätigung siehst du das Meldegeld. Bietet der Verein Artikel an, ste
 
 [![Schritt Bestellung: 60 Euro Meldegeld, zwei kostenlose Eventshirts und zwei Regatta-Essen zu 25 Euro, zusammen 110 Euro](../bilder/melden-bestellung.png){ .bildschirm width=825 height=594 loading=lazy }](../bilder/melden-bestellung.png)
 
-Kreuze auch kostenlose Artikel an. Sonst weiß der Verein nicht, dass du sie möchtest.
+Kreuze auch kostenlose Artikel an. Sonst weiß der Verein nicht, dass du sie möchtest. Nach dem Bezahlen kannst du [nicht mehr ohne Weiteres nachbestellen](meldung-verwalten.md#etwas-lasst-sich-nicht-mehr-andern).
 
 Kostet die Meldung nichts, ist sie nach diesem Schritt abgeschlossen.
 
