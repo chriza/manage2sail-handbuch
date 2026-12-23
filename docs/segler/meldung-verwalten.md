@@ -2,6 +2,11 @@
 
 Du verwaltest deine Meldung im [PORTAL](https://portal.manage2sail.com/de-DE/login/signin) mit dem Konto, mit dem du gemeldet hast.
 
+1. Klicke auf der Startseite unter **Meine nächsten Veranstaltungen** bei der Regatta auf **Zeige**.
+2. Klicke unter **Meine Anmeldungen** auf **Bearbeiten**. Weitere Möglichkeiten stehen unter **Mehr / Rechnung**.
+
+[![Startseite im PORTAL mit der gemeldeten Regatta und der Schaltfläche Zeige](../bilder/segler-start.png){ .bildschirm width=860 height=226 loading=lazy }](../bilder/segler-start.png)
+
 ## Häufige Aufgaben
 
 Zu diesen Aufgaben gibt es kurze Videos des DSV auf YouTube:
