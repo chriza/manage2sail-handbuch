@@ -11,6 +11,9 @@ PORTAL
 ORM
 :   Bereich für Wettfahrten, Wertung und Ergebnisse. In Unterlagen steht die Abkürzung für „Online Race Management“ oder „Online Result Manager“.
 
+CAM
+:   Bereich für Klassenvereinigungen. Dort werden Ranglisten und Liga-Events geführt.
+
 Notice Board
 :   Das digitale Schwarze Brett der Regatta, in INFO **Bekanntmachungen**.
 

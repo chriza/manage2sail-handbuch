@@ -7,6 +7,7 @@ manage2sail besteht aus mehreren Bereichen mit eigenen Adressen. Wer weiß, welc
 | [INFO](https://www.manage2sail.com/de-DE) | Veranstaltungen suchen, Meldelisten, Bekanntmachungen und Ergebnisse lesen | alle | nein |
 | [PORTAL](https://portal.manage2sail.com/de-DE/login/signin) | Regatten anlegen, melden, Meldungen verwalten, Check-in | Segler und Veranstalter | ja |
 | [ORM](https://orm.manage2sail.com/) | Wettfahrten, Wertung, Ergebnisse und Bekanntmachungen verwalten | Wettfahrtleitung, Auswertung, Jury | ja |
+| CAM | Ranglisten und Liga-Events führen | Klassenvereinigungen | ja |
 | [SailorApp](https://juryterminal.manage2sail.com/) | Anträge während der Regatta stellen | Teilnehmer, wenn der Veranstalter sie freigibt | ja, eigene Zugangsdaten |
 
 ## Wie die Bereiche zusammenhängen
