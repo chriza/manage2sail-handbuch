@@ -57,6 +57,26 @@ Die Kopie im PORTAL umfasst nicht die Einstellungen der Auswertung, also zum Bei
 3. Klicke auf **von einer anderen Veranstaltung laden** und wähle die frühere Regatta.
 4. Vergleiche die Einstellungen mit den neuen Segelanweisungen.
 
-## Nur Meldungen übernehmen
+## Meldungen aus einer anderen Veranstaltung übernehmen
 
-Sollen Meldungen aus einer anderen Veranstaltung übernommen werden, nutze **Tools → Lade Einträge einer anderen M2S Veranstaltung**.
+Das ist nützlich, wenn dieselben Boote noch einmal starten, zum Beispiel bei einer Serie.
+
+!!! warning "Die Segler sehen diese Meldungen nicht in ihrem Konto"
+    Übernommene Meldungen sind nicht mit den Konten der Segler verknüpft, auch wenn sie bei der ersten Regatta selbst gemeldet hatten. Mit **Tools → Übertrage Team zu Segler** kannst du sie einzeln übergeben.
+
+    Kläre vorher, ob die Teams mit der neuen Meldung einverstanden sind.
+
+1. Öffne die **neue** Veranstaltung und wähle **Tools → Lade Einträge einer anderen M2S Veranstaltung**.
+2. Stelle oben rechts das Jahr der alten Veranstaltung ein und klicke bei ihr auf **Auswählen**.
+3. Wähle den **Mindeststatus**, den eine Meldung haben muss: **Registered** (gemeldet), **Pending** (ausstehend) oder **Approved** (eingecheckt).
+4. Setze die Prüfpunkte, die bei den neuen Meldungen als erledigt gelten sollen.
+5. Prüfe, welche Klasse in welche kopiert wird. Mit **Nur ausgewählte Teams** suchst du einzelne Boote aus.
+6. Klicke auf **COPY!**. manage2sail macht zuerst nur einen Testlauf.
+7. Sieh dir mit **Zeige mehr** an, welche Boote übernommen würden, und klicke dann noch einmal auf **COPY!**.
+
+!!! danger "Haken bei den Prüfpunkten"
+    Ein Haken gilt für alle übernommenen Boote. **Set 'Paid' Approval** markiert sie als bezahlt, obwohl für die neue Regatta noch kein Geld eingegangen ist. **Set Checked Approval** (Status - OK) ist schon voreingestellt.
+
+Wiederholst du den Vorgang, setze **Überspringe vorhandene Teams**. Dann kommen nur Boote dazu, die noch fehlen.
+
+Hat ein anderer Verein die alte Regatta ausgerichtet, muss er euch in seiner Veranstaltung erst den Zugriff auf die Meldungen erlauben.
