@@ -1,0 +1,38 @@
+# Zugang und Oberfläche
+
+## Vereinszugang bekommen
+
+Einen Vereinszugang kannst du nicht selbst anlegen. **Benutzerkonto erstellen** auf der Anmeldeseite ist für Segler gedacht.
+
+- **Dein Verein nutzt manage2sail schon:** Lass dir die Zugangsdaten von der Person geben, die den Vereinszugang verwaltet.
+- **Dein Verein ist neu:** Öffne das [Supportformular](https://support.manage2sail.com/SupportForm/ChooseIssue?countrycode=GER) und wähle **I organize events and want to join manage2sail**.
+
+## Veranstaltung auswählen
+
+Nach der [Anmeldung im PORTAL](https://portal.manage2sail.com/de-DE/login/signin) siehst du die Liste der Veranstaltungen. Du kannst sie nach Jahr filtern und durchsuchen. Mit **Abgeschlossene Veranstaltungen ebenfalls anzeigen** erscheinen auch die vergangenen.
+
+Ein Klick auf eine Zeile öffnet die Veranstaltung. Der Pfeil oben links führt zurück zur Liste.
+
+## Menü einer Veranstaltung
+
+| Menü | Inhalt |
+| --- | --- |
+| **Veranstaltung** | Unterpunkte **Veranstaltungsdetails**, **Klassen**, **Gebühren**, **Regatta-Artikel** und **API** |
+| **Check-in** | Meldungen suchen, bearbeiten und erfassen, Berichte, E-Mails |
+| **Tools** | Zusatzfunktionen, siehe unten |
+
+Hinter vielen Feldern steht ein Fragezeichen mit einer kurzen Erklärung.
+
+!!! warning "Speichern nicht vergessen"
+    Änderungen gelten erst, wenn du auf **Speichern** klickst.
+
+## Nützliche Tools
+
+| Tool | Wofür |
+| --- | --- |
+| **Kopiere Veranstaltung** | eine frühere Veranstaltung als Vorlage verwenden |
+| **Meldungsimport** | Meldungen aus einer Excel-Vorlage übernehmen |
+| **Lade Einträge einer anderen M2S Veranstaltung** | Meldungen aus einer anderen Veranstaltung übernehmen |
+| **Übertrage Team zu Segler** | eine vom Verein erfasste Meldung an das Konto des Seglers übergeben |
+| **Bugnummern** | Bugnummern verwalten |
+| **ORC-Zertifikate** | Zertifikate für ORC-Wertungen |

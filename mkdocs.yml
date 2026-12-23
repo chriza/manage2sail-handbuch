@@ -1,0 +1,85 @@
+site_name: manage2sail-Handbuch
+site_description: Inoffizielles Handbuch zur Bedienung von manage2sail für Segler und Veranstalter
+site_author: Christoph Zander
+site_url: https://chriza.github.io/manage2sail-handbuch/
+repo_url: https://github.com/chriza/manage2sail-handbuch
+repo_name: chriza/manage2sail-handbuch
+edit_uri: edit/main/docs/
+copyright: Inoffizielles Handbuch von Christoph Zander – kein Angebot des Herstellers von manage2sail
+
+theme:
+  name: material
+  language: de
+  font: false # keine Schriften von Google laden
+  icon:
+    logo: material/sail-boat
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Dunkles Design einschalten
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Helles Design einschalten
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: de
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Link zu diesem Abschnitt
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Start:
+      - index.md
+      - Aufbau von manage2sail: aufbau.md
+  - Für Segler:
+      - segler/index.md
+      - Benutzerkonto und Profil: segler/konto.md
+      - Zu einer Regatta melden: segler/melden.md
+      - Meldung verwalten: segler/meldung-verwalten.md
+      - Meldeliste und Ergebnisse: segler/ergebnisse.md
+      - SailorApp: segler/sailorapp.md
+  - Für Veranstalter:
+      - veranstalter/index.md
+      - Zugang und Oberfläche: veranstalter/zugang.md
+      - Veranstaltung anlegen: veranstalter/regatta-anlegen.md
+      - Klassen: veranstalter/klassen.md
+      - Gebühren und Artikel: veranstalter/gebuehren.md
+      - Meldungen und Check-in: veranstalter/check-in.md
+      - Übergabe an das ORM: veranstalter/orm.md
+  - Hilfe:
+      - Hilfe und Support: hilfe.md
+      - Glossar: glossar.md
+      - Über dieses Handbuch: ueber.md
