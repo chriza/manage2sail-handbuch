@@ -41,7 +41,7 @@ Auch hier erklärt das **?** neben den Feldern die Bedeutung.
 
 ## Einstellungen für die Meldungen
 
-- **Minimale / Maximale Anzahl von Seglern** pro Boot. Bei Einheitsklassen ist das vorausgefüllt.
+- **Minimale / Maximale Anzahl von Seglern** pro Boot, Steuermann oder Steuerfrau mitgezählt. Bei manchen Einheitsklassen ist das vorausgefüllt. Beim H-Boot blieben die Felder im Test leer; trage die Zahl dann selbst ein.
 - **Weiche Obergrenze:** erwartete Zahl der Meldungen. Weitere Meldungen bleiben möglich und erscheinen in der Liste unterhalb einer Linie.
 - **Notfallkontakttyp:** ein Kontakt für das Team, für jedes Crewmitglied oder beides
 - **Verpflichtende Zahlung:** Das Boot ist erst gemeldet, wenn bezahlt wurde. [Nur bei Online-Zahlung verwenden](#verpflichtende-zahlung-nur-online).

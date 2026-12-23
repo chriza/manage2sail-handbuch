@@ -26,6 +26,15 @@ Welche Felder Pflicht sind, legt der Verein für jede Klasse fest. Die Formulare
 
 Der DSV zeigt den Ablauf im Video: [Zu einer Klassenregatta melden](https://www.youtube.com/watch?v=2eXKkX4m-cw) (YouTube).
 
+## Crew steht noch nicht fest
+
+Kennst du beim Melden noch nicht alle Namen, lass die Felder für diese Crewmitglieder **leer**.
+
+!!! warning "Keine Platzhalter eintragen"
+    Schreib nicht „N.N.“, „folgt“ oder erfundene Namen in die Crewfelder. Sonst stehen sie als Personen in der Meldeliste und müssen später korrigiert werden.
+
+Trage die Namen nach, sobald sie feststehen. Wie das geht, steht unter [Meldung verwalten](meldung-verwalten.md).
+
 ## Für andere melden
 
 Die meldende Person muss nicht mitsegeln. Auch Eltern, Trainer oder Crewmitglieder können melden, und eine Person kann mehrere Boote melden.

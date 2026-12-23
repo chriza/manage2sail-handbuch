@@ -73,11 +73,19 @@ Für Meldungen vor Ort oder auf Papier:
 
 1. Klicke auf **Neue Meldung**, wähle die Klasse und trage die Segelnummer ein.
 2. Klicke auf **Speichern**. Erst dann erscheinen die Reiter für Crew und Rechnungen.
-3. Trage im Reiter **Mitglieder** über **Steuermann** und **Crew** die Personen ein.
-4. Ergänze den Reiter **Notfallkontakte**.
-5. Lege im Reiter **Rechnungen** eine Rechnung an. Das geschieht bei selbst erfassten Meldungen nicht automatisch.
+3. Klicke im Reiter **Mitglieder** auf **Steuermann**, trage Nachname und Vorname ein und klicke dort auf **Speichern**.
+4. Klicke für jedes weitere Mitglied auf **Crew** und wiederhole das. Betreuer trägst du über **Trainer** ein.
+5. Ergänze den Reiter **Notfallkontakte**.
+6. Lege im Reiter **Rechnungen** eine Rechnung an. Das geschieht bei selbst erfassten Meldungen nicht automatisch.
 
-manage2sail speichert auch Meldungen ohne Steuermann. Prüfe deshalb, ob alles eingetragen ist.
+So sieht der Reiter bei einem H-Boot aus, dessen drittes Crewmitglied noch nicht feststeht:
+
+[![Reiter Mitglieder mit den Knöpfen Steuermann, Trainer und Crew, darunter eine Steuerfrau und ein Crewmitglied](../bilder/portal-crew.png){ .bildschirm width=866 height=357 loading=lazy }](../bilder/portal-crew.png)
+
+!!! warning "Crew noch nicht bekannt? Feld leer lassen"
+    Trage keine Platzhalter wie „N.N.“ oder „folgt“ ein. Lass die fehlenden Mitglieder weg und ergänze sie, sobald die Namen feststehen.
+
+manage2sail speichert hier auch Meldungen ohne Steuermann oder mit weniger Personen, als die Klasse verlangt, und warnt nicht. Prüfe deshalb spätestens beim Check-in, ob die Crew vollständig ist.
 
 Soll sich das Team danach selbst um die Meldung kümmern, übergib sie mit **Tools → Übertrage Team zu Segler** an das Konto des Seglers.
 
