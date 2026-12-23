@@ -30,7 +30,7 @@ Neben dem echten System gibt es ein Testsystem mit eigenem INFO, PORTAL und ORM.
 | PORTAL | [portal.manage2sail.com](https://portal.manage2sail.com/de-DE/login/signin) | [Test-PORTAL](https://sailing.st-software.com/portal) |
 | ORM | [orm.manage2sail.com](https://orm.manage2sail.com/) | [Test-ORM](https://sailing.st-software.com/sailingorm) |
 
-- Klappt die Anmeldung im Testsystem mit deinen Zugangsdaten nicht, frage beim [Support](hilfe.md) nach einem Zugang.
+- Die Adressen und Zugangsdaten zum Testsystem stehen in der **Lizenzmail**, die dein Verein für manage2sail bekommen hat. Frage die Person, die den Vereinszugang verwaltet. Ist die Mail nicht mehr auffindbar, hilft der [Support](hilfe.md).
 - Verwende **erfundene Namen und Adressen**. Auch andere können sehen, was du im Test-INFO veröffentlichst.
 - Schreibe „TEST“ in den Namen der Veranstaltung. Auch im Testsystem lässt sie sich nicht löschen.
 - Prüfe vor jeder Eingabe die Adresse im Browser: Testsystem und echtes System sehen fast gleich aus.
