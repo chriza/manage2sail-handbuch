@@ -20,6 +20,12 @@ Du kannst die Regatta auch im PORTAL unter **Veranstaltungen** suchen und dort b
 
 Das Formular führt dich durch mehrere Schritte. Ein rotes Ausrufezeichen zeigt, wo noch Pflichtangaben fehlen. Mit **Weiter** und **Vorherige** wechselst du den Schritt. Welche Felder Pflicht sind, legt der Verein für jede Klasse fest. Deshalb sieht das Formular nicht bei jeder Regatta gleich aus. Die Bilder zeigen eine Meldung im H-Boot mit drei Personen.
 
+### Nutzungsbedingungen
+
+Lies die Nutzungsbedingungen des Veranstalters und klicke auf **Ich stimme zu**. Erst danach beginnt die eigentliche Meldung.
+
+[![Schritt Nutzungsbedingungen mit der Schaltfläche Ich stimme zu](../bilder/melden-bedingungen.png){ .bildschirm width=825 height=368 loading=lazy }](../bilder/melden-bedingungen.png)
+
 ### 1. Segler
 
 [![Schritt Segler: Steuermann und Crew 1 ausgewählt, Crew 2 leer](../bilder/melden-segler.png){ .bildschirm width=825 height=563 loading=lazy }](../bilder/melden-segler.png)
@@ -51,12 +57,13 @@ Gib eine Person an Land an, die im Notfall erreichbar ist. Sie soll die Daten al
 
 [![Schritt Kontakte mit Vorname, Nachname, Mobiltelefon, Festnetz und eMail der Notfall-Kontaktperson](../bilder/melden-kontakt.png){ .bildschirm width=825 height=548 loading=lazy }](../bilder/melden-kontakt.png)
 
-Verlass dich nicht darauf, dass der Notfallkontakt aus deinem Profil hier schon steht. Ist das Formular leer, trage ihn noch einmal ein.
+Prüfe den Kontakt auch dann, wenn die Felder schon ausgefüllt sind. Im Test stand hier die Person aus der **vorigen Meldung**, nicht die aus dem Profil. Bei der ersten Meldung war das Formular leer.
 
 ### 3. Boot
 
 [![Schritt Boot mit Land, Segelnummer in zwei Feldern, Bootsname, Team-Club und Notiz an den Veranstalter](../bilder/melden-boot.png){ .bildschirm width=825 height=595 loading=lazy }](../bilder/melden-boot.png)
 
+- **Bootsname:** Hast du die Segelnummer schon einmal gemeldet, kann er bereits ausgefüllt sein.
 - **Segelnummer:** Bei „GER 1234“ gehört `GER` in das erste Feld und `1234` in das zweite.
 - **Team-Club:** der Verein, für den das Boot startet
 - **Notiz:** Nachricht an den veranstaltenden Verein

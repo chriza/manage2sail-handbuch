@@ -53,7 +53,7 @@ Im Reiter **Profil** hinterlegst du deine Stammdaten. manage2sail übernimmt sie
 | **Persönlich** | Name, Telefon, Geburtstag, Geschlecht, ID- oder Passnummer, Heimathafen |
 | **Standard Rechnungsanschrift** | Name und Adresse für die Rechnung |
 | **Segeln** | Nation, World Sailing ID, Klassifizierungscode und Verein |
-| **Standard Notfall Kontakt** | Person an Land, die im Notfall erreichbar ist. Prüfe sie trotzdem bei jeder [Meldung](melden.md#2-kontakte), sie wird nicht immer übernommen. |
+| **Standard Notfall Kontakt** | Person an Land, die im Notfall erreichbar ist. Prüfe sie trotzdem bei jeder [Meldung](melden.md#2-kontakte); dort kann stattdessen der Kontakt aus der vorigen Meldung stehen. |
 | **Nationale ID's** | Nummern der Verbände aus Belgien, Norwegen, den Niederlanden und der Schweiz. Für deutsche Segler nicht nötig. |
 
 [![Abschnitte Segeln, Nationale ID's und Standard Notfall Kontakt im Profil](../bilder/segler-profil-segeln.png){ .bildschirm width=866 height=414 loading=lazy }](../bilder/segler-profil-segeln.png)
