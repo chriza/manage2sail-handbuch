@@ -23,6 +23,8 @@
 
 ## Grunddaten
 
+[![Formular Grunddaten im PORTAL mit Name, Veranstaltungstagen, Meldezeitraum und dem Haken Sichtbar im INFO](../bilder/portal-grunddaten.png){ .bildschirm width=866 height=657 loading=lazy }](../bilder/portal-grunddaten.png)
+
 | Feld | Bedeutung |
 | --- | --- |
 | **Name** | Name, wie er in der Ausschreibung steht |
@@ -82,6 +84,10 @@ Hier legst du fest, was beim Check-in geprüft wird. Die Tabelle hat zwei Spalte
 - **Syncronisieren ins ORM:** Diese Punkte müssen erfüllt sein, damit ein Boot an die Auswertung übergeben wird.
 
 Zur Auswahl stehen **Status - OK**, **Bezahl-Status**, **Versichert**, **Disclaimer**, **Vermessungstatus**, **Lizenz** und drei eigene Punkte, die du selbst benennst, zum Beispiel für das Einverständnis der Eltern.
+
+Je nach Version sind die Spalten englisch beschriftet: **Used Approvals** und **Needed for ORM**. Hier müssen **Status - OK** und **Bezahl-Status** erfüllt sein:
+
+[![Tabelle der Prüfpunkte: Status - OK und Bezahl-Status sind für die Meldung und für das ORM angehakt](../bilder/portal-pruefpunkte.png){ .bildschirm width=866 height=470 loading=lazy }](../bilder/portal-pruefpunkte.png)
 
 Bei einer neuen Veranstaltung können mehrere Punkte schon angehakt sein, auch für das ORM. Entferne, was ihr nicht prüft, sonst bleiben Boote beim Check-in hängen.
 

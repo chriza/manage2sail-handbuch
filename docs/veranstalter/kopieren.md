@@ -15,6 +15,10 @@ Findet eine Regatta jedes Jahr statt, brauchst du sie nicht neu anzulegen. Kopie
 6. Wähle unter **Bootsklasse kopieren** die Klassen aus. Mit **Alle** nimmst du alle auf einmal.
 7. Klicke oben rechts auf **Erzeuge Kopie**.
 
+So sieht das Formular vor dem Ausfüllen aus:
+
+[![Formular Kopiere Veranstaltung mit den alten Terminen, leerem Rechnungskürzel und dem Knopf Erzeuge Kopie](../bilder/portal-kopieren.png){ .bildschirm width=866 height=657 loading=lazy }](../bilder/portal-kopieren.png)
+
 Danach öffnet sich gleich die neue Veranstaltung. Sie ist noch **nicht** im INFO sichtbar, und die Klassen stehen auf **Neu**. Du kannst also in Ruhe alles prüfen, bevor jemand melden kann.
 
 ## Was wird übernommen?
@@ -73,6 +77,8 @@ Das ist nützlich, wenn dieselben Boote noch einmal starten, zum Beispiel bei ei
 5. Prüfe, welche Klasse in welche kopiert wird. Mit **Nur ausgewählte Teams** suchst du einzelne Boote aus.
 6. Klicke auf **COPY!**. manage2sail macht zuerst nur einen Testlauf.
 7. Sieh dir mit **Zeige mehr** an, welche Boote übernommen würden, und klicke dann noch einmal auf **COPY!**.
+
+[![Optionen beim Übernehmen von Meldungen: Mindeststatus, Prüfpunkte, Klassenzuordnung und der Knopf COPY](../bilder/portal-meldungen-uebernehmen.png){ .bildschirm width=880 height=344 loading=lazy }](../bilder/portal-meldungen-uebernehmen.png)
 
 !!! danger "Haken bei den Prüfpunkten"
     Ein Haken gilt für alle übernommenen Boote. **Set 'Paid' Approval** markiert sie als bezahlt, obwohl für die neue Regatta noch kein Geld eingegangen ist. **Set Checked Approval** (Status - OK) ist schon voreingestellt.

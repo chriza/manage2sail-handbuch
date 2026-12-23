@@ -12,6 +12,12 @@ Suche die Regatta unter [Veranstaltungen](https://www.manage2sail.com/de-DE/even
 | **Ergebnisse** | veröffentlichte Ergebnisse |
 | **Bekanntmachungen** | Aushänge der Wettfahrtleitung und der Jury |
 
+[![Regattaseite im INFO mit den Reitern Details, Klassen, Meldungen, Ergebnisse und Bekanntmachungen](../bilder/info-regatta.png){ .bildschirm width=866 height=272 loading=lazy }](../bilder/info-regatta.png)
+
+Unter **Meldungen** stehen die gemeldeten Boote:
+
+[![Reiter Meldungen mit drei Testbooten, Segelnummer, Bootsname und Steuermann](../bilder/info-meldungen.png){ .bildschirm width=866 height=330 loading=lazy }](../bilder/info-meldungen.png)
+
 ## Ergebnisse lesen
 
 1. Öffne **Ergebnisse** und wähle die Klasse oder Gruppe.

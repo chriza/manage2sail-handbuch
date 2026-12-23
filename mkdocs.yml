@@ -42,6 +42,9 @@ plugins:
   - search:
       lang: de
 
+extra_css:
+  - css/bilder.css
+
 markdown_extensions:
   - admonition
   - attr_list

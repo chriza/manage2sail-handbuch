@@ -2,6 +2,10 @@
 
 Diese Zusatzfunktionen findest du in der Veranstaltung unter **Tools**.
 
+Einige Einträge sind je nach Version englisch beschriftet.
+
+[![Geöffnetes Menü Tools mit Meldungsimport, Lade Einträge, Transfer Team To Sailor und Kopiere Veranstaltung](../bilder/portal-tools.png){ .bildschirm width=866 height=370 loading=lazy }](../bilder/portal-tools.png)
+
 ## Veranstaltung kopieren
 
 Mit **Kopiere Veranstaltung** legst du aus einer früheren Regatta eine neue an. Die Anleitung steht unter [Veranstaltungen kopieren](kopieren.md).

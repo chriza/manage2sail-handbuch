@@ -10,6 +10,8 @@ Unter **Veranstaltung → Gebühren** gibt es drei Reiter. Gehe sie von links na
 
 Unter **Die Gebühr ist für** wählst du, ob der Betrag einmal für das Boot (**Anmeldung**) oder für jedes **Crew-Mitglied** gilt. Beides lässt sich mit zwei Einträgen kombinieren.
 
+[![Reiter Gebühren mit einer Klasse, dem Knopf Plus und einer Anmeldegebühr von 50 Euro für alle Kategorien](../bilder/portal-gebuehren.png){ .bildschirm width=880 height=345 loading=lazy }](../bilder/portal-gebuehren.png)
+
 !!! example "Beispiel: Aufschlag für späte Meldungen"
     Bis zum 1. Mai kostet die Meldung 50 €, danach 75 €. Online gemeldet werden kann bis zum 20. Mai.
 

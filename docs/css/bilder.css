@@ -1,0 +1,7 @@
+/* Bildschirmfotos: feiner Rand, damit helle Bilder sich vom Hintergrund abheben */
+.md-typeset img.bildschirm {
+  display: block;
+  height: auto;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.2rem;
+}

@@ -21,6 +21,10 @@ Der Status bestimmt, ob Segler melden können. Mit **Status ändern** in der Kla
 | **Beendet** | Veranstaltung ist vorbei |
 | **Abgebrochen** | Klasse findet nicht statt |
 
+Hake die Klassen an, wähle den neuen Status und klicke auf **Ändere Status von**:
+
+[![Seite Status ändern: Klasse angehakt, Status Anmeldungen möglich gewählt, daneben der Knopf Ändere Status von](../bilder/portal-klassenstatus.png){ .bildschirm width=880 height=270 loading=lazy }](../bilder/portal-klassenstatus.png)
+
 !!! tip "Segler können nicht melden?"
     Prüfe den Status der Klasse und den Meldezeitraum. Beides muss passen.
 

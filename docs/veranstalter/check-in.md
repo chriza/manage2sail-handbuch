@@ -4,6 +4,8 @@ Unter **Check-in** verwaltest du alle Meldungen, vom Meldebeginn bis zur Regatta
 
 ## Meldung finden
 
+[![Check-in-Übersicht mit Suche, Filtern und drei Testbooten, davon zwei eingecheckt und eines ausstehend](../bilder/portal-check-in.png){ .bildschirm width=866 height=580 loading=lazy }](../bilder/portal-check-in.png)
+
 Nutze das Suchfeld oder filtere nach Klasse, Bezahlkategorie, Nation, Geschlecht und Status. Voreingestellt ist **Nur aktive**, also gemeldete, ausstehende und eingecheckte Boote. Zurückgewiesene Meldungen siehst du erst, wenn du den Status umstellst.
 
 | Status | Bedeutung |
@@ -43,6 +45,8 @@ Stehen **alle** Meldungen auf „Nicht komplett“, ist bei der Klasse vermutlic
 3. [Verbuche die Zahlung](#zahlung-verbuchen), falls sie noch offen ist.
 4. Setze unter **Bestätigungen** die erledigten Punkte.
 5. Klicke auf **Speichern & Schließen**.
+
+[![Geöffnete Meldung mit Segelnummer, Bootsname und den Bestätigungen Status - OK und Bezahl-Status](../bilder/portal-meldung.png){ .bildschirm width=866 height=595 loading=lazy }](../bilder/portal-meldung.png)
 
 **Status - OK** kannst du auch direkt in der Übersicht anhaken.
 

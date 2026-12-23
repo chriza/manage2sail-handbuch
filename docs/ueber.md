@@ -6,6 +6,8 @@ Dieses Handbuch schreibt Christoph Zander. Es ist **inoffiziell**: Es stammt wed
 
 Etwas ist falsch, veraltet oder fehlt? Lege ein [Issue auf GitHub](https://github.com/chriza/manage2sail-handbuch/issues) an oder schlage über das Stift-Symbol oben auf der Seite direkt eine Änderung vor.
 
+Die Bilder zeigen das Testsystem mit erfundenen Booten und Personen. In eurem PORTAL kann manches etwas anders aussehen.
+
 Bitte lade keine Screenshots mit Namen oder Kontaktdaten echter Teilnehmer hoch.
 
 ## Quellen
