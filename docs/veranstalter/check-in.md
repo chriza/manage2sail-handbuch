@@ -48,7 +48,7 @@ Stehen **alle** Meldungen auf „Nicht komplett“, ist bei der Klasse vermutlic
 
 [![Geöffnete Meldung mit Segelnummer, Bootsname und den Bestätigungen Status - OK und Bezahl-Status](../bilder/portal-meldung.png){ .bildschirm width=866 height=595 loading=lazy }](../bilder/portal-meldung.png)
 
-**Status - OK** kannst du auch direkt in der Übersicht anhaken.
+**Status - OK** kannst du auch direkt in der Übersicht anhaken. Eine rote Sprechblase in der Übersicht zeigt, dass das Team eine Notiz hinterlassen hat.
 
 Steht dort nicht **Eingecheckt**, fehlt noch ein Prüfpunkt.
 
@@ -66,6 +66,24 @@ Danach steht die Rechnung auf **Bezahlt**.
 
 !!! note "Bezahlt ohne Rechnung"
     Wurde außerhalb von manage2sail bezahlt und es gibt keine Rechnung, setzt **Force PAID state** den Bezahl-Status direkt. Solche Meldungen tragen in der Übersicht ein Ausrufezeichen. Gibt es eine Rechnung, verbuche immer dort.
+
+## Zahlung löschen
+
+Das brauchst du, wenn eine Zahlung falsch verbucht ist oder ein Team seine bezahlte Meldung zurücknehmen möchte.
+
+1. Öffne in der Meldung den Reiter **Rechnungen**. Schneller geht es in der Übersicht über den Einkaufswagen.
+2. Klicke bei der Rechnung auf **Zeige Bezahlungen**.
+3. Klicke in der Zeile der **Zahlung** auf **Löschen** und bestätige mit **Ja**.
+
+[![Reiter Rechnungen mit aufgeklappter Zahlung, in deren Zeile rechts die Schaltfläche Löschen steht](../bilder/portal-zahlung-loeschen.png){ .bildschirm width=980 height=340 loading=lazy }](../bilder/portal-zahlung-loeschen.png)
+
+Die Rechnung bleibt erhalten und steht wieder auf **Nicht bezahlt**.
+
+!!! warning "Nicht verwechseln"
+    - **Zurückzahlen** ist dafür der falsche Weg. Damit legt manage2sail zusätzliche Bestellungen mit Gegenbuchung an.
+    - Bei unbezahlten Rechnungen gibt es auch in der Zeile der **Rechnung** ein **Löschen**. Das betrifft die Rechnung, nicht die Zahlung.
+
+Geld fließt beim Löschen nicht. Eine Erstattung überweist der Verein selbst.
 
 ## Meldung selbst erfassen
 
@@ -98,7 +116,7 @@ Meldungen lassen sich nicht löschen.
 - **Reaktiviere:** Die Meldung wird wieder aktiv.
 
 !!! tip "Ein Team möchte eine bezahlte Meldung zurücknehmen"
-    Segler können bezahlte Meldungen nicht selbst zurücknehmen. Lösche dafür bei der Meldung die verbuchte Zahlung, damit sie wieder als unbezahlt gilt. Danach kann das Team sie bis zum Meldeschluss [selbst zurücknehmen](../segler/meldung-verwalten.md#meldung-zurucknehmen). Kläre vorher, ob ihr das Meldegeld erstattet.
+    Segler können bezahlte Meldungen nicht selbst zurücknehmen. [Lösche dafür die Zahlung](#zahlung-loschen), damit die Meldung wieder als unbezahlt gilt. Danach kann das Team sie bis zum Meldeschluss [selbst zurücknehmen](../segler/meldung-verwalten.md#meldung-zurucknehmen). Kläre vorher, ob ihr das Meldegeld erstattet.
 
 ## E-Mails verschicken
 
