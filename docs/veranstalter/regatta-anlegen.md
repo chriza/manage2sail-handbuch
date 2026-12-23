@@ -7,6 +7,11 @@
 3. Fülle unter **Veranstaltung → Veranstaltungsdetails** die Reiter aus, die unten beschrieben sind.
 4. Klicke auf **Speichern**.
 
+!!! warning "Rote Zahlen an den Reitern"
+    Fehlt ein Pflichtfeld, wird nicht gespeichert, und es erscheint auch keine Meldung. Stattdessen steht an den betroffenen Reitern eine rote Zahl, zum Beispiel **Zahlungen (2)**. Öffne diese Reiter und fülle die rot markierten Felder aus. Gespeichert ist erst, wenn nach dem Klick auf **Speichern** keine rote Zahl mehr da ist.
+
+    Leicht übersehen werden **Haftungsbeschränkung** (Dokumente und Logos), **Rechnungskürzel** und **Überweisungsinformationen** (beide Zahlungen).
+
 !!! danger "Veranstaltungen lassen sich nicht löschen"
     Lege eine Veranstaltung erst an, wenn sie wirklich stattfinden soll, und nicht zum Ausprobieren.
 
@@ -40,14 +45,14 @@ Enden die Online-Meldungen später als der Meldeschluss der Ausschreibung, etwa 
 - **Rechtliche Hinweise:** Datenschutz-Info, Haftungsbeschränkung und Text für den ausgedruckten Haftungsausschluss (Disclaimer). Mit **Kopie vom Club Profil** übernimmst du die Texte eures Vereins.
 - **ORM PDF Ausgaben:** Logos für die Listen aus dem ORM.
 
-Der Haftungsbeschränkung müssen Segler zustimmen, bevor sie melden können.
+Die **Haftungsbeschränkung** ist ein Pflichtfeld. Segler müssen ihr zustimmen, bevor sie melden können.
 
 ## Zahlungen
 
 - **Zahlungen akzeptiert von:** Auswahl aus den Zahlungsarten, die im Vereinsprofil hinterlegt sind, zum Beispiel Überweisung, PayPal oder Barzahlung. Mit **Nur Club/Verein** steht eine Zahlungsart nur euch beim Check-in zur Verfügung, nicht den Seglern.
-- **Überweisungsinformationen:** Bankverbindung für die Segler
+- **Überweisungsinformationen:** Bankverbindung für die Segler, Pflichtfeld bei Zahlung per Überweisung
 - **Zahlungsziel:** Frist in Tagen
-- **Rechnungskürzel:** Vorsatz für die Rechnungsnummern, zum Beispiel `KW2014` für die Kieler Woche 2014
+- **Rechnungskürzel:** Vorsatz für die Rechnungsnummern, zum Beispiel `KW2014` für die Kieler Woche 2014. Pflichtfeld, höchstens 10 Buchstaben und Ziffern ohne Leerzeichen und Umlaute
 - **Rechnungstext:** Text auf der gedruckten Rechnung
 
 ## In Bezug auf das Team
@@ -60,6 +65,8 @@ Hier legst du fest, was beim Check-in geprüft wird. Die Tabelle hat zwei Spalte
 - **Syncronisieren ins ORM:** Diese Punkte müssen erfüllt sein, damit ein Boot an die Auswertung übergeben wird.
 
 Zur Auswahl stehen **Status - OK**, **Bezahl-Status**, **Versichert**, **Disclaimer**, **Vermessungstatus**, **Lizenz** und drei eigene Punkte, zum Beispiel für das Einverständnis der Eltern.
+
+Bei einer neuen Veranstaltung können mehrere Punkte schon angehakt sein, auch für das ORM. Entferne, was ihr nicht prüft, sonst bleiben Boote beim Check-in hängen.
 
 !!! warning "Ohne Haken kommt jedes Boot ins ORM"
     Ist in der Spalte **Syncronisieren ins ORM** nichts gewählt, wird jede Meldung sofort freigegeben, auch wenn sie noch nicht bezahlt ist. Wähle mindestens einen Punkt, zum Beispiel **Status - OK**.

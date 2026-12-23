@@ -17,5 +17,5 @@ Bitte lade keine Screenshots mit Namen oder Kontaktdaten echter Teilnehmer hoch.
 
 ## Stand
 
-- **Für Veranstalter:** Bezeichnungen und Hilfetexte im PORTAL wurden im Dezember 2026 mit Version 1.0.2.988 abgeglichen.
+- **Für Veranstalter:** Bezeichnungen und Hilfetexte im PORTAL wurden im Dezember 2026 mit Version 1.0.2.988 abgeglichen. Das Anlegen einer Veranstaltung, Klassen, Gebühren und Check-in wurden im Testsystem durchgespielt.
 - **Für Segler und ORM:** Diese Teile beruhen überwiegend auf den genannten Unterlagen und können in der aktuellen Version anders aussehen.

@@ -5,8 +5,8 @@
 Unter **Veranstaltung → Gebühren** gibt es drei Reiter. Gehe sie von links nach rechts durch:
 
 1. **Bezahlkategorien:** Lege Gruppen mit eigenem Preis an, zum Beispiel „Jugend“ und „Erwachsene“. Gilt ein Preis für alle, brauchst du keine.
-2. **Datum:** Füge ein Datum hinzu, wenn der Preis vom Meldezeitpunkt abhängt. Es ist jeweils der letzte Tag eines Zeitraums.
-3. **Gebühren:** Klicke bei der Klasse auf **+** und trage Name, Kategorie und Beträge ein. Mit **Bearbeiten** änderst du sie später.
+2. **Datum:** Füge ein Datum hinzu, wenn der Preis vom Meldezeitpunkt abhängt. Es ist jeweils der letzte Tag eines Zeitraums. Das Ende des Meldezeitraums steht schon in der Liste.
+3. **Gebühren:** Klicke bei der Klasse auf **+** und trage Name, Kategorie und Beträge ein. Bestätige mit dem Häkchen. Ohne Kategorie gilt die Gebühr für alle. Mit **Bearbeiten** änderst du sie später.
 
 Unter **Die Gebühr ist für** wählst du, ob der Betrag einmal für das Boot (**Anmeldung**) oder für jedes **Crew-Mitglied** gilt. Beides lässt sich mit zwei Einträgen kombinieren.
 

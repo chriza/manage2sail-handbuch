@@ -8,23 +8,55 @@ Nutze das Suchfeld oder filtere nach Klasse, Bezahlkategorie, Nation, Geschlecht
 
 | Status | Bedeutung |
 | --- | --- |
-| **Gemeldet** | Meldung ist eingegangen |
-| **Ausstehend** | es fehlt noch etwas |
+| **Gemeldet** | Meldung ist da, noch kein Prüfpunkt erfüllt |
+| **Ausstehend** | ein Teil der Prüfpunkte ist erfüllt |
+| **Eingecheckt** | alle Prüfpunkte sind erfüllt |
 | **Nicht komplett** | Meldung ist unvollständig |
-| **Eingecheckt** | Check-in ist erledigt |
 | **Zurückgewiesen** | vom Verein abgelehnt |
 | **Abgebrochen** | Meldung wurde zurückgenommen |
 
-## Meldung bearbeiten
+Zwischen **Gemeldet**, **Ausstehend** und **Eingecheckt** wechselt der Status von selbst, je nachdem, welche [Prüfpunkte](regatta-anlegen.md#prufung-der-meldungen) erfüllt sind.
+
+## Boot einchecken
 
 1. Klicke bei der Meldung auf **Bearbeiten**.
-2. Korrigiere die Angaben, falls nötig.
-3. Ist das Meldegeld eingegangen, wähle **Zahlung abschließen**.
-4. Setze die erledigten [Prüfpunkte](regatta-anlegen.md#prufung-der-meldungen) und speichere.
+2. Vergleiche Segelnummer, Crew und Notfallkontakt mit den Angaben des Teams.
+3. [Verbuche die Zahlung](#zahlung-verbuchen), falls sie noch offen ist.
+4. Setze unter **Bestätigungen** die erledigten Punkte.
+5. Klicke auf **Speichern & Schließen**.
+
+**Status - OK** kannst du auch direkt in der Übersicht anhaken.
+
+Steht dort nicht **Eingecheckt**, fehlt noch ein Prüfpunkt.
+
+## Zahlung verbuchen
+
+Den **Bezahl-Status** kannst du nicht von Hand anhaken. Er ergibt sich aus der Rechnung.
+
+1. Öffne in der Meldung den Reiter **Rechnungen**.
+2. Öffne die vorhandene Rechnung. Gibt es keine, klicke auf **Neue Rechnung**; das Meldegeld ist dann schon eingetragen.
+3. Prüfe bei einer neuen Rechnung die **Adresse des Empfängers**. Vorbelegt ist die angemeldete Person aus dem Regattabüro. Die Adresse des Teams übernimmst du mit **Adresse eintragen von**.
+4. Wähle den **Zahlungstyp**, zum Beispiel **Barzahlung**. Ohne ihn passiert im nächsten Schritt nichts.
+5. Klicke auf **Zahlung abschließen**. Über den Pfeil daneben lädst du die Rechnung gleich mit herunter.
+
+Danach steht die Rechnung auf **Bezahlt**.
+
+!!! note "Bezahlt ohne Rechnung"
+    Wurde außerhalb von manage2sail bezahlt und es gibt keine Rechnung, setzt **Force PAID state** den Bezahl-Status direkt. Solche Meldungen tragen in der Übersicht ein Ausrufezeichen. Gibt es eine Rechnung, verbuche immer dort.
 
 ## Meldung selbst erfassen
 
-Für Meldungen vor Ort oder auf Papier nutzt du **Neue Meldung**. Soll sich der Segler danach selbst darum kümmern, übergib sie mit **Tools → Übertrage Team zu Segler** an sein Konto.
+Für Meldungen vor Ort oder auf Papier:
+
+1. Klicke auf **Neue Meldung**, wähle die Klasse und trage die Segelnummer ein.
+2. Klicke auf **Speichern**. Erst dann erscheinen die Reiter für Crew und Rechnungen.
+3. Trage im Reiter **Mitglieder** über **Steuermann** und **Crew** die Personen ein.
+4. Ergänze den Reiter **Notfallkontakte**.
+5. Lege im Reiter **Rechnungen** eine Rechnung an. Das geschieht bei selbst erfassten Meldungen nicht automatisch.
+
+manage2sail speichert auch Meldungen ohne Steuermann. Prüfe deshalb, ob alles eingetragen ist.
+
+Soll sich das Team danach selbst um die Meldung kümmern, übergib sie mit **Tools → Übertrage Team zu Segler** an das Konto des Seglers.
 
 ## Ablehnen, zurücknehmen, reaktivieren
 
@@ -44,9 +76,11 @@ Meldungen lassen sich nicht löschen.
 
 Du kannst auswählen, ob Registrator, Steuerleute, Crew oder Trainer die Nachricht bekommen. **Registrator** ist die Person, die gemeldet hat. Prüfe vor dem Absenden mit **Zeige Empfänger**, wer angeschrieben wird.
 
+Nutzt ihr die [SailorApp](../segler/sailorapp.md), verschickst du hier auch deren Zugangsdaten. Dafür gibt es fertige Textbausteine.
+
 ## Listen und Berichte
 
-Über den Meldungen findest du unter anderem **Meldeliste**, **Checkin-Liste**, **Crew-Liste**, **Bericht Regattaartikel** und **Bericht Kontakdaten**.
+Über den Meldungen findest du unter anderem **Meldeliste**, **Checkin-Liste**, **Crew-Liste**, **Bericht Regattaartikel** und **Bericht Kontakdaten**. Für die Meldeliste musst du vorher eine Klasse im Filter wählen.
 
 !!! warning "Personenbezogene Daten"
     Crew- und Kontaktlisten gehören nicht ans Schwarze Brett. Vernichte Ausdrucke nach der Regatta.
