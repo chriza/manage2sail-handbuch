@@ -117,6 +117,20 @@ Im Reiter **Rechnungen** stehen danach drei Einträge:
 !!! note "Es fließt kein Geld zurück"
     Trotz des Namens überweist manage2sail nichts. Lass die drei Einträge so stehen, sie gehören zusammen.
 
+### Restbetrag verbuchen
+
+Hat das Team die Differenz bezahlt, verbuchst du sie wie jede andere Zahlung:
+
+1. Klicke im Reiter **Rechnungen** bei der neuen Rechnung auf **Bearbeiten**.
+2. Vergleiche den Betrag bei **Zu bezahlen** mit dem Zahlungseingang. **TOTAL** ist die ganze Bestellung, **Kreditkarte** auch hier das Guthaben.
+3. Prüfe den **Zahlungstyp** und klicke auf **Zahlung abschließen**.
+
+[![Rechnung mit der Zeile Zu bezahlen 50 Euro, Total 110 Euro, Kreditkarte 60 Euro](../bilder/portal-restbetrag.png){ .bildschirm width=732 height=83 loading=lazy }](../bilder/portal-restbetrag.png)
+
+Die neue Rechnung steht danach auf **Bezahlt**. Unter **Zeige Bezahlungen** ist nur die Differenz als Zahlung eingetragen.
+
+### Doch zurücknehmen?
+
 Möchte das Team nicht ändern, sondern die Meldung zurücknehmen, [lösche stattdessen die Zahlung](#zahlung-loschen).
 
 ## Meldung selbst erfassen
