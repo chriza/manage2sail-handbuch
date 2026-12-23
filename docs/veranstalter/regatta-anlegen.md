@@ -16,7 +16,7 @@
     Lege im echten System nur Veranstaltungen an, die wirklich stattfinden sollen. Zum Üben und Ausprobieren gibt es das [Testsystem](../aufbau.md#testsystem-zum-uben).
 
 !!! tip "Jedes Jahr dieselbe Regatta?"
-    Mit **Tools → Kopiere Veranstaltung** übernimmst du eine frühere Veranstaltung. Prüfe danach alle Termine, Gebühren und Dokumente.
+    Mit **Tools → Kopiere Veranstaltung** übernimmst du eine frühere Veranstaltung. Wie das geht, steht unter [Veranstaltungen kopieren](kopieren.md).
 
 !!! tip "Hilfe direkt am Feld"
     Neben vielen Feldern steht ein **?**. Fahre mit der Maus darüber, dann erscheint eine kurze Erklärung. Einige davon gibt es nur auf Englisch. Die wichtigsten sind hier eingearbeitet.

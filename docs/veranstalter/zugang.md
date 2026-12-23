@@ -35,7 +35,7 @@ Die wichtigsten sind unter [Werkzeuge](werkzeuge.md) beschrieben.
 
 | Tool | Wofür |
 | --- | --- |
-| **Kopiere Veranstaltung** | eine frühere Veranstaltung als Vorlage verwenden |
+| **Kopiere Veranstaltung** | eine frühere Veranstaltung [als Vorlage verwenden](kopieren.md) |
 | **Meldungsimport** | Meldungen aus einer Excel-Vorlage übernehmen |
 | **Lade Einträge einer anderen M2S Veranstaltung** | Meldungen aus einer anderen Veranstaltung übernehmen |
 | **Übertrage Team zu Segler** | eine vom Verein erfasste Meldung an das Konto des Seglers übergeben |

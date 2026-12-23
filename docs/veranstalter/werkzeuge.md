@@ -4,9 +4,7 @@ Diese Zusatzfunktionen findest du in der Veranstaltung unter **Tools**.
 
 ## Veranstaltung kopieren
 
-**Kopiere Veranstaltung** legt aus einer früheren Regatta eine neue an. Passe Namen und Termine an und wähle, welche Klassen und Einstellungen übernommen werden.
-
-Kopiert wird nur der Teil im PORTAL. Die Einstellungen der Klassen im ORM holst du dort im [Setup](wertung.md#klasse-einrichten) mit **von einer anderen Veranstaltung laden**.
+Mit **Kopiere Veranstaltung** legst du aus einer früheren Regatta eine neue an. Die Anleitung steht unter [Veranstaltungen kopieren](kopieren.md).
 
 ## Meldungen aus Excel übernehmen
 

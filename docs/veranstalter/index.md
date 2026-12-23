@@ -10,7 +10,7 @@ Arbeite die Schritte der Reihe nach ab. Die Veranstaltung im PORTAL soll genau d
 - [ ] [Vereinszugang zum PORTAL](zugang.md) vorhanden
 - [ ] [Benutzer und Rechte](benutzer.md) für Regattabüro, Auswertung und Jury eingerichtet
 - [ ] Ausschreibung fertig
-- [ ] [Veranstaltung angelegt](regatta-anlegen.md): Termin, Meldezeitraum, Ort, Dokumente, Zahlungsarten
+- [ ] [Veranstaltung angelegt](regatta-anlegen.md) oder [vom Vorjahr kopiert](kopieren.md): Termin, Meldezeitraum, Ort, Dokumente, Zahlungsarten
 - [ ] [Klassen angelegt](klassen.md) und Pflichtfelder festgelegt
 - [ ] [Gebühren und Artikel](gebuehren.md) eingetragen
 - [ ] Alles mit der Ausschreibung verglichen
