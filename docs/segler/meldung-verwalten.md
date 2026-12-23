@@ -58,7 +58,19 @@ Ist deine Meldung schon bezahlt, kannst du manches nicht mehr selbst ändern:
 - Crewmitglieder hinzufügen, wenn das Meldegeld von der Anzahl der Crewmitglieder abhängt
 - Artikel nachbestellen, leider auch kostenlose
 
-Bitte den Verein, die Meldung dafür freizugeben. Er nutzt im Check-in die Funktion [Zurückzahlen](../veranstalter/check-in.md#bezahlte-meldung-andern-lassen). Dein bezahlter Betrag wird dir gutgeschrieben, und nach der Änderung zahlst du nur die Differenz.
+Bitte den Verein, die Meldung dafür freizugeben. Er nutzt im Check-in die Funktion [Zurückzahlen](../veranstalter/check-in.md#bezahlte-meldung-andern-lassen). Dein bezahlter Betrag wird dir gutgeschrieben.
+
+Unter **Meine Anmeldungen** steht dann in der Spalte **Bezahlt** das Wort **Zurückgezahlt**. Geld bekommst du dabei nicht überwiesen, und deine Meldung bleibt bestehen. So geht es weiter:
+
+1. Klicke auf **Bearbeiten** und ändere die Crew oder die Bestellung.
+2. Prüfe im Schritt **Bestellung** die Beträge. Bei **Betrag von rückerstatteter Bestellung** steht dein Guthaben, bei **Gesamtsumme** der Rest, den du noch zahlen musst.
+3. Klicke auf **Weiter**, wähle die Zahlungsart und klicke auf **Beenden**.
+
+[![Schritt Bestellung mit 110 Euro gesamt, 60 Euro Guthaben und 50 Euro Gesamtsumme](../bilder/melden-guthaben.png){ .bildschirm width=937 height=664 loading=lazy }](../bilder/melden-guthaben.png)
+
+Im Beispiel waren 60 € Meldegeld bezahlt. Nachbestellt wurden drei kostenlose Eventshirts und zwei Essen zu je 25 €. Zu zahlen bleiben 50 €.
+
+Unter **Mehr / Rechnung** findest du danach drei Rechnungen: die ursprüngliche, eine mit negativem Betrag und die neue. Die neue lautet im Beispiel auf 110 €, überweisen musst du aber nur die Differenz.
 
 Bei allem anderen wende dich ebenfalls an den Verein. Er kann Meldungen beim Check-in bearbeiten.
 

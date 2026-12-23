@@ -96,12 +96,26 @@ Dafür gibt es **Zurückzahlen**:
 
 1. Öffne in der Meldung den Reiter **Rechnungen**.
 2. Klicke bei der bezahlten Rechnung auf **Zurückzahlen**.
-3. Sage dem Team Bescheid, dass es die Meldung jetzt ändern kann.
+3. Bestätige die Rückfrage mit **Ja**. Sie spricht von „stornieren“, die Meldung bleibt aber bestehen.
+4. Sage dem Team Bescheid, dass es die Meldung jetzt ändern kann.
 
 manage2sail schreibt dem Team den bisher bezahlten Betrag gut, und das Meldegeld gilt wieder als unbezahlt. Nach der Änderung zahlt das Team nur noch die Differenz.
 
+Im Reiter **Rechnungen** stehen danach drei Einträge:
+
+[![Reiter Rechnungen nach dem Zurückzahlen mit drei Einträgen über 60, minus 60 und 60 Euro](../bilder/portal-zurueckzahlen.png){ .bildschirm width=974 height=352 loading=lazy }](../bilder/portal-zurueckzahlen.png)
+
+| Eintrag | Status | Bedeutung |
+| --- | --- | --- |
+| neue Rechnung | **Nicht bezahlt**, **Mit Kreditkarte** | Diese Rechnung gilt ab jetzt. Hier kommen die Änderungen des Teams hinzu. |
+| Rechnung mit negativem Betrag | **Zurückzahlen** | Gegenbuchung zur ursprünglichen Rechnung |
+| ursprüngliche Rechnung | **Zurückgezahlt**, **Bezahlt** | Die Zahlung des Teams bleibt hier verbucht. |
+
+!!! info "„Mit Kreditkarte“ heißt hier: mit Guthaben"
+    Das ist vermutlich ein Übersetzungsfehler. Laut ?-Info enthält die Rechnung ein Guthaben aus der stornierten Bestellung. Mit einer Kreditkarte hat das nichts zu tun.
+
 !!! note "Es fließt kein Geld zurück"
-    Trotz des Namens überweist manage2sail nichts. Für die Buchhaltung entstehen zwei weitere Bestellungen, eine davon mit negativem Betrag. Das ist richtig so.
+    Trotz des Namens überweist manage2sail nichts. Lass die drei Einträge so stehen, sie gehören zusammen.
 
 Möchte das Team nicht ändern, sondern die Meldung zurücknehmen, [lösche stattdessen die Zahlung](#zahlung-loschen).
 
