@@ -64,6 +64,9 @@ Den **Bezahl-Status** kannst du nicht von Hand anhaken. Er ergibt sich aus der R
 
 Danach steht die Rechnung auf **Bezahlt**.
 
+!!! tip "Rechnung bezahlt, Bezahl-Status leer?"
+    Das kann passieren, wenn du die Rechnung gerade erst über **Neue Rechnung** angelegt hast. Öffne die Meldung noch einmal und klicke auf **Speichern & Schließen**. Danach stimmt der **Bezahl-Status** auch in der Übersicht. **Force PAID state** brauchst du dafür nicht.
+
 !!! note "Bezahlt ohne Rechnung"
     Wurde außerhalb von manage2sail bezahlt und es gibt keine Rechnung, setzt **Force PAID state** den Bezahl-Status direkt. Solche Meldungen tragen in der Übersicht ein Ausrufezeichen. Gibt es eine Rechnung, verbuche immer dort.
 

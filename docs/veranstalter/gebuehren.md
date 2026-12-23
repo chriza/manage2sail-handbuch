@@ -19,7 +19,7 @@ Unter **Die Gebühr ist für** wählst du, ob der Betrag einmal für das Boot (*
     2. Füge im Reiter **Datum** den 1. Mai hinzu.
     3. Trage im Reiter **Gebühren** für den Zeitraum bis 1. Mai 50 € und für den bis 20. Mai 75 € ein.
 
-Vergleiche die Beträge mit der Ausschreibung, **bevor** du Meldungen freigibst. Eine Gebühr, mit der schon gemeldet wurde, lässt sich möglicherweise nicht mehr ändern oder löschen. Trägst du eine Gebühr erst später ein, gilt sie nur für neue Meldungen; frühere bleiben kostenlos.
+Vergleiche die Beträge mit der Ausschreibung, **bevor** du Meldungen freigibst. Eine Gebühr, mit der schon gemeldet wurde, lässt sich möglicherweise nicht mehr ändern oder löschen. Trägst du eine Gebühr erst später ein, gilt sie nur für neue Meldungen. Bei früheren legst du im Check-in selbst eine [neue Rechnung](check-in.md#zahlung-verbuchen) an, das Meldegeld ist darin schon eingetragen.
 
 ## Regatta-Artikel
 
