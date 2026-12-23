@@ -41,7 +41,7 @@ Wiederhole das nach jeder Änderung im PORTAL. Teilnehmerdaten korrigierst du im
 
 ## Ein Boot fehlt im ORM
 
-- Fehlt beim Check-in ein Punkt, der für das ORM verlangt ist?
+- Fehlt beim Check-in ein Punkt, der für das ORM verlangt ist? Bei [Booten, die nicht erscheinen](check-in.md#boote-die-nicht-erscheinen), ist das so gewollt.
 - Wurde die Meldung abgelehnt?
 - Wurde nach der letzten Änderung synchronisiert?
 

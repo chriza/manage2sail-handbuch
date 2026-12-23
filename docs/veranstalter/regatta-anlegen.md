@@ -35,7 +35,7 @@
 | **Zeitzone** | damit das INFO die Zeiten in Ortszeit anzeigt |
 | **Sichtbar im INFO** | macht die Veranstaltung öffentlich; [bis zu 30 Minuten Verzögerung](#noch-nicht-zu-sehen) |
 | **Interne Veranstaltung** | nicht öffentlich sichtbar, Segler können aber über ihr Konto melden |
-| **Meldungsimport aktiviert** | nur nötig, wenn ihr Meldungen über die Excel-Vorlage übernehmt |
+| **Meldungsimport aktiviert** | nur nötig, wenn ihr [Meldungen über die Excel-Vorlage](werkzeuge.md#meldungen-aus-excel-ubernehmen) übernehmt; schaltet sich nach jedem Import wieder aus |
 | **XRR Import aktiviert** | Schnittstelle zu World Sailing. Dafür müssen auch bei den Klassen die Felder für World Sailing (WS) aktiviert sein. |
 | **Spotlight** | hebt die Veranstaltung innerhalb des Verbands hervor. Auf der Startseite des INFO können das nur Administratoren. |
 | **Hide registration button** | blendet den gelben Meldeknopf der Veranstaltung aus, zum Beispiel wenn für einzelne Klassen auf einer anderen Website gemeldet wird |

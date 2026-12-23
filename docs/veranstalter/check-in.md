@@ -163,11 +163,20 @@ Soll sich das Team danach selbst um die Meldung kümmern, übergib sie mit **Too
 Meldungen lassen sich nicht löschen.
 
 - **Ablehnen:** Der Verein nimmt die Meldung nicht an.
-- **Zurücknehmen:** Das Team tritt nicht an.
+- **Zurücknehmen:** Das Team zieht seine Meldung zurück.
 - **Reaktiviere:** Die Meldung wird wieder aktiv.
 
 !!! tip "Ein Team möchte eine bezahlte Meldung zurücknehmen"
     Segler können bezahlte Meldungen nicht selbst zurücknehmen. [Lösche dafür die Zahlung](#zahlung-loschen), damit die Meldung wieder als unbezahlt gilt. Danach kann das Team sie bis zum Meldeschluss [selbst zurücknehmen](../segler/meldung-verwalten.md#meldung-zurucknehmen). Kläre vorher, ob ihr das Meldegeld erstattet.
+
+## Boote, die nicht erscheinen
+
+Boote, die nicht zur Regatta kommen, musst du **nicht ablehnen**. Lass ihre Meldung einfach stehen und setze die Haken beim Check-in nicht.
+
+Welche Meldungen an das ORM gehen, steuerst du in den Veranstaltungsdetails unter [**In Bezug auf das Team**](regatta-anlegen.md#prufung-der-meldungen) in der Spalte **Needed for ORM**. Boote, denen dort ein verlangter Punkt fehlt, werden nicht übergeben.
+
+!!! tip "Status - OK als Zeichen für „ist da“"
+    Verlange für das ORM auch **Status - OK** und setze diesen Haken erst, wenn das Team wirklich eingecheckt hat. Reicht allein der **Bezahl-Status**, kommen auch Boote ins ORM, die bezahlt haben, aber nicht erschienen sind.
 
 ## E-Mails verschicken
 
