@@ -99,7 +99,7 @@ Deine Meldung steht jetzt auf der Regattaseite im PORTAL unter **Meine Anmeldung
 [![Meine Anmeldungen: eine kostenlose Meldung in Grün und eine unbezahlte in Orange, jeweils mit Bearbeiten und Mehr / Rechnung](../bilder/melden-fertig.png){ .bildschirm width=825 height=260 loading=lazy }](../bilder/melden-fertig.png)
 
 - **Bearbeiten:** Meldung ändern, zum Beispiel Crew nachtragen
-- **Mehr / Rechnung:** Rechnung herunterladen oder die Meldung mit **Abbrechen/zurücknehmen** zurückziehen
+- **Mehr / Rechnung:** Rechnung herunterladen oder [Meldung zurücknehmen](meldung-verwalten.md#meldung-zurucknehmen)
 - **Checkin Bericht** und **Laufzettel:** Unterlagen für den Check-in ausdrucken
 
 Mit **Eine weitere Anmeldung** meldest du ein zweites Boot in derselben Klasse.

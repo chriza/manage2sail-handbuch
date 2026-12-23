@@ -8,7 +8,7 @@ manage2sail ist ein Regattamanager im Browser: Vereine legen ihre Regatten an un
 | --- | --- |
 | ein Benutzerkonto anlegen | [Benutzerkonto und Profil](segler/konto.md) |
 | mich zu einer Regatta anmelden | [Zu einer Regatta melden](segler/melden.md) |
-| meine Meldung ändern oder zurückziehen | [Meldung verwalten](segler/meldung-verwalten.md) |
+| meine Meldung ändern oder zurücknehmen | [Meldung verwalten](segler/meldung-verwalten.md) |
 | Ergebnisse ansehen | [Meldeliste und Ergebnisse](segler/ergebnisse.md) |
 | als Verein eine Regatta ausschreiben | [Veranstaltung anlegen](veranstalter/regatta-anlegen.md) |
 | Meldegelder festlegen | [Gebühren und Artikel](veranstalter/gebuehren.md) |

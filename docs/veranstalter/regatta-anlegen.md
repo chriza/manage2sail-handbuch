@@ -31,7 +31,7 @@
 | **Alternative Bezeichnung** | weiterer Name, unter dem Segler die Veranstaltung bei der Suche finden |
 | **Ersatz für Info** | Kurzname, der im Link zur Veranstaltung statt der langen ID steht, ohne Leerzeichen und Umlaute |
 | **Veranstaltungstage** | erster und letzter Tag |
-| **Meldezeitraum** | in dieser Zeit können Segler online melden |
+| **Meldezeitraum** | in dieser Zeit können Segler online melden und ihre Meldung selbst zurücknehmen |
 | **Zeitzone** | damit das INFO die Zeiten in Ortszeit anzeigt |
 | **Sichtbar im INFO** | macht die Veranstaltung öffentlich; [bis zu 30 Minuten Verzögerung](#noch-nicht-zu-sehen) |
 | **Interne Veranstaltung** | nicht öffentlich sichtbar, Segler können aber über ihr Konto melden |

@@ -3,9 +3,26 @@
 Du verwaltest deine Meldung im [PORTAL](https://portal.manage2sail.com/de-DE/login/signin) mit dem Konto, mit dem du gemeldet hast.
 
 1. Klicke auf der Startseite unter **Meine nächsten Veranstaltungen** bei der Regatta auf **Zeige**.
-2. Klicke unter **Meine Anmeldungen** auf **Bearbeiten**. Unter **Mehr / Rechnung** lädst du die Rechnung herunter oder ziehst die Meldung mit **Abbrechen/zurücknehmen** zurück.
+2. Klicke unter **Meine Anmeldungen** auf **Bearbeiten**. Unter **Mehr / Rechnung** lädst du die Rechnung herunter oder [nimmst die Meldung zurück](#meldung-zurucknehmen).
 
 [![Startseite im PORTAL mit der gemeldeten Regatta und der Schaltfläche Zeige](../bilder/segler-start.png){ .bildschirm width=860 height=226 loading=lazy }](../bilder/segler-start.png)
+
+## Meldung zurücknehmen
+
+Bis zum Ende des Meldezeitraums kannst du deine Meldung selbst zurücknehmen. Danach wende dich an den Verein.
+
+1. Öffne die Regatta und suche die Meldung unter **Meine Anmeldungen**. Bei mehreren Meldungen in einer Klasse hilft das Datum in der Spalte **Erstellt**.
+2. Klicke auf **Mehr / Rechnung** und dann auf **Abbrechen/zurücknehmen**.
+3. Bestätige die Rückfrage mit **Ja**.
+
+[![Geöffnetes Menü Mehr / Rechnung bei einer Meldung mit dem Eintrag Abbrechen/zurücknehmen](../bilder/zuruecknehmen-menue.png){ .bildschirm width=846 height=205 loading=lazy }](../bilder/zuruecknehmen-menue.png)
+
+[![Rückfrage, ob die Anmeldung wirklich abgebrochen werden soll, mit Ja und Nein](../bilder/zuruecknehmen-frage.png){ .bildschirm width=568 height=180 loading=lazy }](../bilder/zuruecknehmen-frage.png)
+
+Die Meldung verschwindet danach aus **Meine Anmeldungen**.
+
+!!! warning "Meldegeld beim Zurücknehmen"
+    Ob du das Meldegeld zurückbekommst oder trotzdem zahlen musst, steht in der Ausschreibung. Frage im Zweifel den Verein.
 
 ## Häufige Aufgaben
 
@@ -14,11 +31,8 @@ Zu diesen Aufgaben gibt es kurze Videos des DSV auf YouTube:
 | Aufgabe | Video |
 | --- | --- |
 | Crewmitglied nachmelden | [Ein Crew-Mitglied nachmelden](https://www.youtube.com/watch?v=bJ25EoE-tnw) |
-| Meldung zurückziehen | [Eine Meldung zurückziehen](https://www.youtube.com/watch?v=6hiKZEt8VX0) |
+| Meldung zurücknehmen | [Eine Meldung zurückziehen](https://www.youtube.com/watch?v=6hiKZEt8VX0) |
 | Rechnung herunterladen | [Eine Rechnung herunterladen](https://www.youtube.com/watch?v=vT_GGrSpy74) |
-
-!!! warning "Meldegeld beim Zurückziehen"
-    Ob du das Meldegeld zurückbekommst oder trotzdem zahlen musst, steht in der Ausschreibung. Frage im Zweifel den Verein.
 
 ## Etwas lässt sich nicht mehr ändern
 
