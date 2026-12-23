@@ -173,7 +173,7 @@ Meldungen lassen sich nicht löschen.
 
 Boote, die nicht zur Regatta kommen, musst du **nicht ablehnen**. Lass ihre Meldung einfach stehen und setze die Haken beim Check-in nicht.
 
-Welche Meldungen an das ORM gehen, steuerst du in den Veranstaltungsdetails unter [**In Bezug auf das Team**](regatta-anlegen.md#prufung-der-meldungen) in der Spalte **Needed for ORM**. Boote, denen dort ein verlangter Punkt fehlt, werden nicht übergeben.
+Welche Meldungen an das ORM gehen, steuerst du in den Veranstaltungsdetails unter [**In Bezug auf das Team**](regatta-anlegen.md#prufung-der-meldungen) in der Spalte **Syncronisieren ins ORM**, je nach Version auch **Needed for ORM** genannt. Boote, denen dort ein verlangter Punkt fehlt, werden nicht übergeben.
 
 !!! tip "Status - OK als Zeichen für „ist da“"
     Verlange für das ORM auch **Status - OK** und setze diesen Haken erst, wenn das Team wirklich eingecheckt hat. Reicht allein der **Bezahl-Status**, kommen auch Boote ins ORM, die bezahlt haben, aber nicht erschienen sind.
