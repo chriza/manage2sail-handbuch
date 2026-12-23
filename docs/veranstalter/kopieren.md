@@ -15,6 +15,8 @@ Findet eine Regatta jedes Jahr statt, brauchst du sie nicht neu anzulegen. Kopie
 6. Wähle unter **Bootsklasse kopieren** die Klassen aus. Mit **Alle** nimmst du alle auf einmal.
 7. Klicke oben rechts auf **Erzeuge Kopie**.
 
+Danach öffnet sich gleich die neue Veranstaltung. Sie ist noch **nicht** im INFO sichtbar, und die Klassen stehen auf **Neu**. Du kannst also in Ruhe alles prüfen, bevor jemand melden kann.
+
 ## Was wird übernommen?
 
 | Auswahl | Inhalt | Voreingestellt |
@@ -31,9 +33,9 @@ Findet eine Regatta jedes Jahr statt, brauchst du sie nicht neu anzulegen. Kopie
 | **Bootsklasse kopieren** | die ausgewählten [Klassen](klassen.md) | nein |
 
 !!! danger "Meldegelder werden nicht kopiert"
-    Beträge und Zahlungstermine musst du in der neuen Veranstaltung immer selbst [eintragen](gebuehren.md#gebuhren).
+    Unter **Gebühren** ist die neue Veranstaltung leer, auch wenn du alle Haken gesetzt hast. Beträge und Zahlungstermine musst du immer selbst [eintragen](gebuehren.md#gebuhren), bevor du die Klassen zum Melden öffnest.
 
-Regatta-Artikel stehen nicht zur Auswahl. Rechne damit, dass du sie neu anlegen musst.
+Meldungen der alten Veranstaltung werden nicht übernommen. Regatta-Artikel stehen nicht zur Auswahl; rechne damit, dass du sie neu anlegen musst.
 
 ## Danach prüfen
 
@@ -44,7 +46,7 @@ Regatta-Artikel stehen nicht zur Auswahl. Rechne damit, dass du sie neu anlegen 
 - [ ] Ansprechpartner und Support-E-Mail aktuell
 - [ ] Sponsoren und Logos aktuell
 - [ ] Regatta-Artikel angelegt
-- [ ] Status der Klassen und **Sichtbar im INFO** erst setzen, wenn alles stimmt
+- [ ] Zum Schluss **Sichtbar im INFO** anhaken und die Klassen auf **Anmeldungen möglich** setzen
 
 ## Einstellungen im ORM übernehmen
 
