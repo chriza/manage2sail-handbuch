@@ -58,12 +58,29 @@ Im Reiter **Profil** hinterlegst du deine Stammdaten. manage2sail übernimmt sie
 
 [![Abschnitte Segeln, Nationale ID's und Standard Notfall Kontakt im Profil](../bilder/segler-profil-segeln.png){ .bildschirm width=866 height=414 loading=lazy }](../bilder/segler-profil-segeln.png)
 
-- **Verein nicht in der Liste?** Klicke auf **Mein Verein / Club ist nicht in der Liste**.
+- **Verein nicht in der Liste?** Klicke auf **Mein Verein / Club ist nicht in der Liste** und trage Name und Kürzel selbst ein. So gibst du auch [mehrere Vereine](#mehrere-vereine-angeben) an.
 - **World Sailing ID:** Brauchst du nur, wenn du eine hast oder die Regatta sie verlangt.
 - **ID- oder Passnummer:** Trage sie nur ein, wenn eine Regatta sie verlangt.
 - **Notfallkontakt:** Sage der Person Bescheid, dass du ihre Daten angibst.
 
 Klicke nach jeder Änderung auf **Speichern**. Halte vor allem Verein, Telefonnummer und Notfallkontakt aktuell.
+
+### Mehrere Vereine angeben
+
+Aus der Liste lässt sich nur ein Verein wählen. Gehörst du mehreren an, trägst du sie von Hand ein:
+
+1. Klicke unter **Club** auf **Mein Verein / Club ist nicht in der Liste**. Statt der Liste erscheinen die Felder **Name** und **Kürzel**.
+2. Trage bei **Name** die ausgeschriebenen Vereinsnamen ein, getrennt durch `/` oder `|`.
+3. Trage bei **Kürzel** die offiziellen Vereinskürzel ein, in derselben Reihenfolge und mit demselben Trennzeichen.
+4. Klicke auf **Speichern**.
+
+[![Abschnitt Segeln im Profil: Bei Club stehen statt der Liste die Felder Name und Kürzel](../bilder/segler-mehrere-vereine.png){ .bildschirm width=866 height=248 loading=lazy }](../bilder/segler-mehrere-vereine.png)
+
+!!! example "Beispiel mit erfundenen Vereinen"
+    - **Name:** `Segelclub Musterstadt / Yachtclub Beispielsee`
+    - **Kürzel:** `SCM / YCB`
+
+Mit **Wählen Sie einen Verein/Club aus der Liste** kommst du zur Auswahl zurück.
 
 ### Passwort oder E-Mail-Adresse ändern
 
