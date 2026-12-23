@@ -97,6 +97,9 @@ Meldungen lassen sich nicht löschen.
 - **Zurücknehmen:** Das Team tritt nicht an.
 - **Reaktiviere:** Die Meldung wird wieder aktiv.
 
+!!! tip "Ein Team möchte eine bezahlte Meldung zurücknehmen"
+    Segler können bezahlte Meldungen nicht selbst zurücknehmen. Lösche dafür bei der Meldung die verbuchte Zahlung, damit sie wieder als unbezahlt gilt. Danach kann das Team sie bis zum Meldeschluss [selbst zurücknehmen](../segler/meldung-verwalten.md#meldung-zurucknehmen). Kläre vorher, ob ihr das Meldegeld erstattet.
+
 ## E-Mails verschicken
 
 | Schaltfläche | Empfänger |

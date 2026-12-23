@@ -3,23 +3,40 @@
 Du verwaltest deine Meldung im [PORTAL](https://portal.manage2sail.com/de-DE/login/signin) mit dem Konto, mit dem du gemeldet hast.
 
 1. Klicke auf der Startseite unter **Meine nächsten Veranstaltungen** bei der Regatta auf **Zeige**.
-2. Klicke unter **Meine Anmeldungen** auf **Bearbeiten**. Unter **Mehr / Rechnung** lädst du die Rechnung herunter oder [nimmst die Meldung zurück](#meldung-zurucknehmen).
+2. Klicke unter **Meine Anmeldungen** auf **Bearbeiten**. Unter **Mehr / Rechnung** lädst du die [Rechnung herunter](#rechnung-herunterladen) oder [nimmst die Meldung zurück](#meldung-zurucknehmen).
 
 [![Startseite im PORTAL mit der gemeldeten Regatta und der Schaltfläche Zeige](../bilder/segler-start.png){ .bildschirm width=860 height=226 loading=lazy }](../bilder/segler-start.png)
 
+[![Geöffnetes Menü Mehr / Rechnung bei einer unbezahlten Meldung mit Rechnung herunterladen und Abbrechen/zurücknehmen](../bilder/zuruecknehmen-menue.png){ .bildschirm width=776 height=175 loading=lazy }](../bilder/zuruecknehmen-menue.png)
+
+## Rechnung herunterladen
+
+Klicke auf **Mehr / Rechnung** und dann auf **Rechnung herunterladen**. Du bekommst ein PDF. Bei kostenlosen Meldungen fehlt dieser Punkt.
+
+Solange der Verein die Zahlung nicht verbucht hat, ist es eine **vorläufige Rechnung**. Als Zahlungstag steht dort „Not Paid“. Lade die Rechnung nach dem Bezahlen noch einmal herunter, wenn du einen Beleg über die Zahlung brauchst.
+
+[![Vorläufige Rechnung über 110 Euro mit Regatta-Essen, Eventshirt und Meldegeld, Zahlungstag Not Paid](../bilder/rechnung-vorlaeufig.png){ .bildschirm width=865 height=830 loading=lazy }](../bilder/rechnung-vorlaeufig.png)
+
+Gib bei einer Überweisung am besten die **Transaktionsnummer** an. So kann der Verein die Zahlung deiner Meldung zuordnen.
+
 ## Meldung zurücknehmen
 
-Bis zum Ende des Meldezeitraums kannst du deine Meldung selbst zurücknehmen. Danach wende dich an den Verein.
+Bis zum Meldeschluss, also dem Ende des Meldezeitraums, kannst du eine **unbezahlte oder kostenlose** Meldung selbst zurücknehmen. Danach wende dich an den Verein.
 
 1. Öffne die Regatta und suche die Meldung unter **Meine Anmeldungen**. Bei mehreren Meldungen in einer Klasse hilft das Datum in der Spalte **Erstellt**.
 2. Klicke auf **Mehr / Rechnung** und dann auf **Abbrechen/zurücknehmen**.
 3. Bestätige die Rückfrage mit **Ja**.
 
-[![Geöffnetes Menü Mehr / Rechnung bei einer Meldung mit dem Eintrag Abbrechen/zurücknehmen](../bilder/zuruecknehmen-menue.png){ .bildschirm width=846 height=205 loading=lazy }](../bilder/zuruecknehmen-menue.png)
-
 [![Rückfrage, ob die Anmeldung wirklich abgebrochen werden soll, mit Ja und Nein](../bilder/zuruecknehmen-frage.png){ .bildschirm width=568 height=180 loading=lazy }](../bilder/zuruecknehmen-frage.png)
 
 Die Meldung verschwindet danach aus **Meine Anmeldungen**.
+
+### Meldung ist schon bezahlt
+
+Eine bezahlte Meldung kannst du nur zusammen mit dem Verein zurücknehmen:
+
+1. Bitte den Verein, die Zahlung im Check-in zu löschen. Deine Meldung gilt dann wieder als unbezahlt.
+2. Nimm die Meldung wie oben beschrieben zurück. Auch das geht nur bis zum Meldeschluss.
 
 !!! warning "Meldegeld beim Zurücknehmen"
     Ob du das Meldegeld zurückbekommst oder trotzdem zahlen musst, steht in der Ausschreibung. Frage im Zweifel den Verein.
