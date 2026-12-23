@@ -40,11 +40,20 @@ Auch hier erklärt das **?** neben den Feldern die Bedeutung.
 - **Minimale / Maximale Anzahl von Seglern** pro Boot. Bei Einheitsklassen ist das vorausgefüllt.
 - **Weiche Obergrenze:** erwartete Zahl der Meldungen. Weitere Meldungen bleiben möglich und erscheinen in der Liste unterhalb einer Linie.
 - **Notfallkontakttyp:** ein Kontakt für das Team, für jedes Crewmitglied oder beides
-- **Verpflichtende Zahlung:** Das Boot ist erst gemeldet, wenn bezahlt wurde.
+- **Verpflichtende Zahlung:** Das Boot ist erst gemeldet, wenn bezahlt wurde. [Nur bei Online-Zahlung verwenden](#verpflichtende-zahlung-nur-online).
 - **Is Invitational:** Einladungsregatta. Segler können nicht selbst melden. Ihr legt die Meldung an und übertragt sie über die E-Mail-Adresse an das Konto des Seglers.
 - **Ext. Registration URL:** Adresse, wenn für die Klasse auf einer anderen Website gemeldet wird. Die Meldeknöpfe führen dann dorthin, und zwar **unabhängig vom Status der Klasse**. Sie verschwinden erst nach Ende des Meldezeitraums.
 - **Deaktiviere die Sailor App:** schaltet die SailorApp nur für diese Klasse ab.
 - **Team- / Club-Name anstatt Segel Nr. wählen:** für Mannschaftsregatten wie die Liga, bei denen ein Boot einen Verein oder ein Land vertritt. **Eigene Team-Flagge zulassen** erlaubt dazu eine eigene Flagge.
+
+### Verpflichtende Zahlung nur online
+
+Setze den Haken bei **Verpflichtende Zahlung** nur, wenn die Segler ausschließlich mit Online-Bezahlmethoden wie PayPal zahlen können.
+
+!!! warning "Nicht zusammen mit Überweisung oder Barzahlung"
+    Bei diesen Zahlungsarten geht das Geld nicht direkt beim Melden ein. Die Meldungen landen dann immer im Status **Nicht komplett**.
+
+Welche Zahlungsarten Segler wählen können, legst du in der Veranstaltung unter [Zahlungen](regatta-anlegen.md#zahlungen) fest. Eine Zahlungsart mit dem Haken **Nur Club/Verein** steht nur euch beim Check-in zur Verfügung.
 
 ## Pflichtfelder festlegen
 

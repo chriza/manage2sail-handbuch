@@ -11,11 +11,14 @@ Nutze das Suchfeld oder filtere nach Klasse, Bezahlkategorie, Nation, Geschlecht
 | **Gemeldet** | Meldung ist da, noch kein Prüfpunkt erfüllt |
 | **Ausstehend** | ein Teil der Prüfpunkte ist erfüllt |
 | **Eingecheckt** | alle Prüfpunkte sind erfüllt |
-| **Nicht komplett** | Meldung ist unvollständig |
+| **Nicht komplett** | Meldung ist nicht abgeschlossen, zum Beispiel weil eine [verpflichtende Zahlung](klassen.md#verpflichtende-zahlung-nur-online) fehlt |
 | **Zurückgewiesen** | vom Verein abgelehnt |
 | **Abgebrochen** | Meldung wurde zurückgenommen |
 
 Zwischen **Gemeldet**, **Ausstehend** und **Eingecheckt** wechselt der Status von selbst, je nachdem, welche [Prüfpunkte](regatta-anlegen.md#prufung-der-meldungen) erfüllt sind.
+
+!!! tip "Alle Meldungen stehen auf „Nicht komplett“?"
+    Prüfe bei der Klasse, ob **Verpflichtende Zahlung** gesetzt ist, obwohl ihr Überweisung oder Barzahlung anbietet.
 
 ## Boot einchecken
 
