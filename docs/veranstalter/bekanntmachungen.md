@@ -3,7 +3,7 @@
 Unter **Bekanntmachungen** im ORM führst du das digitale Schwarze Brett der Regatta. Was du dort veröffentlichst, steht im INFO.
 
 !!! note "Stand dieser Seite"
-    Menüs und Bezeichnungen wurden im Dezember 2026 im Testsystem abgeglichen. Die Abläufe stammen aus einer älteren Anleitung und sind noch nicht vollständig nachgeprüft. Probiere sie vor der Regatta aus.
+    Menüs und Bezeichnungen wurden im Dezember 2026 im Testsystem abgeglichen. Die Abläufe stammen aus einer älteren Anleitung und sind noch nicht vollständig nachgeprüft. Probiere sie vor der Regatta im [Testsystem](../aufbau.md#testsystem-zum-uben) aus.
 
 **Du brauchst:** das Recht **ORM Notice Board Manager** oder **ORM Admin**. Die Rechte lassen sich [nach Bereichen aufteilen](benutzer.md#benutzer-anlegen).
 

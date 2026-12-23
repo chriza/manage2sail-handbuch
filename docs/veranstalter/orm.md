@@ -4,6 +4,8 @@ Das [ORM](https://orm.manage2sail.com/) ist der Bereich für Wettfahrten, Wertun
 
 ## Production oder Shadow-Test?
 
+Im echten System gibt es zwei ORM:
+
 | System | Zweck |
 | --- | --- |
 | **Production ORM** | die echte Regatta |
@@ -12,7 +14,7 @@ Das [ORM](https://orm.manage2sail.com/) ist der Bereich für Wettfahrten, Wertun
 !!! danger "Echte Ergebnisse nur im Production ORM"
     Ergebnisse und Einstellungen aus dem Shadow-Test lassen sich nicht übernehmen.
 
-Der Shadow-Test arbeitet mit den echten Meldungen aus dem PORTAL. So kannst du eine ungewohnte Wertung vor der Regatta ausprobieren.
+Der Shadow-Test arbeitet mit den echten Meldungen aus dem PORTAL. So kannst du eine ungewohnte Wertung vor der Regatta ausprobieren. Willst du dagegen den ganzen Ablauf mit erfundenen Daten üben, nimm das [Testsystem](../aufbau.md#testsystem-zum-uben).
 
 ## Die Regatta fehlt im ORM
 

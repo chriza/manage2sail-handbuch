@@ -20,6 +20,21 @@ manage2sail besteht aus mehreren Bereichen mit eigenen Adressen. Wer weiß, welc
 !!! tip "Merksatz"
     PORTAL = Ausschreibung, ORM = Segelanweisungen, INFO = was die Öffentlichkeit sieht.
 
+## Testsystem zum Üben
+
+Neben dem echten System gibt es ein Testsystem mit eigenem INFO, PORTAL und ORM. Dort kannst du eine Regatta vom Anlegen bis zum Ergebnis durchspielen, ohne dass sie im echten Regattakalender steht.
+
+| Bereich | Echtes System | Testsystem |
+| --- | --- | --- |
+| INFO | [www.manage2sail.com](https://www.manage2sail.com/de-DE) | [Test-INFO](https://sailing.st-software.com/sailinginfo) |
+| PORTAL | [portal.manage2sail.com](https://portal.manage2sail.com/de-DE/login/signin) | [Test-PORTAL](https://sailing.st-software.com/portal) |
+| ORM | [orm.manage2sail.com](https://orm.manage2sail.com/) | [Test-ORM](https://sailing.st-software.com/sailingorm) |
+
+- Klappt die Anmeldung im Testsystem mit deinen Zugangsdaten nicht, frage beim [Support](hilfe.md) nach einem Zugang.
+- Verwende **erfundene Namen und Adressen**. Auch andere können sehen, was du im Test-INFO veröffentlichst.
+- Schreibe „TEST“ in den Namen der Veranstaltung. Auch im Testsystem lässt sie sich nicht löschen.
+- Prüfe vor jeder Eingabe die Adresse im Browser: Testsystem und echtes System sehen fast gleich aus.
+
 ## Warum Änderungen nicht sofort überall ankommen
 
 INFO, PORTAL, ORM und CAM laufen auf eigenen Servern, zwischen denen die Daten abgeglichen werden. Deshalb erscheint nicht alles sofort überall:

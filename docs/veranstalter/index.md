@@ -2,6 +2,9 @@
 
 Arbeite die Schritte der Reihe nach ab. Die Veranstaltung im PORTAL soll genau das abbilden, was in der Ausschreibung steht.
 
+!!! tip "Erst üben, dann veröffentlichen"
+    Im [Testsystem](../aufbau.md#testsystem-zum-uben) kannst du alles gefahrlos ausprobieren. Im echten System lassen sich Veranstaltungen nicht mehr löschen.
+
 ## Checkliste
 
 - [ ] [Vereinszugang zum PORTAL](zugang.md) vorhanden

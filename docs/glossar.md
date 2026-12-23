@@ -14,6 +14,12 @@ ORM
 CAM
 :   Bereich für Klassenvereinigungen. Dort werden Ranglisten und Liga-Events geführt.
 
+Testsystem
+:   Eigenes INFO, PORTAL und ORM zum Üben, getrennt vom echten System. Siehe [Testsystem zum Üben](aufbau.md#testsystem-zum-uben).
+
+Shadow-Test ORM
+:   Zweites ORM im echten System, um Wertungen mit den echten Meldungen auszuprobieren.
+
 Notice Board
 :   Das digitale Schwarze Brett der Regatta, in INFO **Bekanntmachungen**.
 

@@ -3,7 +3,7 @@
 Diese Seite beschreibt die normale Punktwertung einer Einheitsklasse im ORM. Für Yardstick, Altersgruppen und Gruppensegeln lies danach [Besondere Wertungen](sonderwertungen.md).
 
 !!! note "Stand dieser Seite"
-    Menüs und Bezeichnungen wurden im Dezember 2026 im Testsystem abgeglichen. Die Abläufe stammen aus einer älteren Anleitung und sind noch nicht vollständig nachgeprüft. Probiere sie vor der Regatta aus.
+    Menüs und Bezeichnungen wurden im Dezember 2026 im Testsystem abgeglichen. Die Abläufe stammen aus einer älteren Anleitung und sind noch nicht vollständig nachgeprüft. Probiere sie vor der Regatta im [Testsystem](../aufbau.md#testsystem-zum-uben) aus.
 
 **Du brauchst:** das Recht **ORM Admin** zum Einrichten. Zum Eingeben der Ergebnisse genügt **ORM Scorer**. Die Meldungen sind [übertragen](orm.md).
 

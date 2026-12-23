@@ -1,7 +1,7 @@
 # Besondere Wertungen
 
 !!! note "Stand dieser Seite"
-    Menüs und Bezeichnungen wurden im Dezember 2026 im Testsystem abgeglichen. Die Abläufe stammen aus einer älteren Anleitung und sind noch nicht vollständig nachgeprüft. Probiere sie vor der Regatta aus.
+    Menüs und Bezeichnungen wurden im Dezember 2026 im Testsystem abgeglichen. Die Abläufe stammen aus einer älteren Anleitung und sind noch nicht vollständig nachgeprüft. Probiere sie vor der Regatta im [Testsystem](../aufbau.md#testsystem-zum-uben) aus.
 
 Richte besondere Wertungen vor der Regatta ein und teste sie im [Shadow-Test ORM](orm.md#production-oder-shadow-test).
 

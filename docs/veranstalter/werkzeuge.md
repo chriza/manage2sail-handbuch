@@ -29,7 +29,7 @@ Das lohnt sich, wenn über ein anderes System gemeldet wurde, zum Beispiel bei e
 !!! danger "Schlüssel nie doppelt vergeben"
     Kommt ein Schlüssel zweimal vor, überschreibt der zweite Eintrag den ersten. Der Name allein reicht nicht, denn er kann mehrfach vorkommen.
 
-Die Spaltennamen stammen aus einer älteren Vorlage. Maßgeblich ist die Datei, die du aktuell herunterlädst. Probiere den Import vorher mit wenigen Zeilen aus.
+Die Spaltennamen stammen aus einer älteren Vorlage. Maßgeblich ist die Datei, die du aktuell herunterlädst. Probiere den Import vorher mit wenigen Zeilen im [Testsystem](../aufbau.md#testsystem-zum-uben) aus.
 
 ## Links und QR-Codes für Website und Aushang
 

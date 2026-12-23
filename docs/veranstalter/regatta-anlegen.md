@@ -13,7 +13,7 @@
     Leicht übersehen werden **Haftungsbeschränkung** (Dokumente und Logos), **Rechnungskürzel** und **Überweisungsinformationen** (beide Zahlungen).
 
 !!! danger "Veranstaltungen lassen sich nicht löschen"
-    Lege eine Veranstaltung erst an, wenn sie wirklich stattfinden soll, und nicht zum Ausprobieren.
+    Lege im echten System nur Veranstaltungen an, die wirklich stattfinden sollen. Zum Üben und Ausprobieren gibt es das [Testsystem](../aufbau.md#testsystem-zum-uben).
 
 !!! tip "Jedes Jahr dieselbe Regatta?"
     Mit **Tools → Kopiere Veranstaltung** übernimmst du eine frühere Veranstaltung. Prüfe danach alle Termine, Gebühren und Dokumente.
