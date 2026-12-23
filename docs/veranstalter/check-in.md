@@ -17,8 +17,24 @@ Nutze das Suchfeld oder filtere nach Klasse, Bezahlkategorie, Nation, Geschlecht
 
 Zwischen **Gemeldet**, **Ausstehend** und **Eingecheckt** wechselt der Status von selbst, je nachdem, welche [Prüfpunkte](regatta-anlegen.md#prufung-der-meldungen) erfüllt sind.
 
-!!! tip "Alle Meldungen stehen auf „Nicht komplett“?"
-    Prüfe bei der Klasse, ob **Verpflichtende Zahlung** gesetzt ist, obwohl ihr Überweisung oder Barzahlung anbietet.
+### Meldung hängt auf „Nicht komplett“
+
+Prüfe zuerst die Zahlung: Ist das Geld eingegangen, [verbuche es](#zahlung-verbuchen). Danach ändert sich der Status.
+
+!!! warning "Nach Meldeschluss ändert sich der Status nicht mehr"
+    Ist der Meldezeitraum vorbei oder steht die Klasse auf **Registrierung geschlossen, Veranstaltung läuft**, bleibt die Meldung trotz verbuchter Zahlung auf **Nicht komplett**.
+
+So bekommst du sie trotzdem weiter:
+
+1. Notiere das Ende des Meldezeitraums und den Status der Klasse.
+2. Verlängere den [Meldezeitraum](regatta-anlegen.md#grunddaten). Hat die Klasse abweichende Meldetage, verlängere sie dort.
+3. Setze den [Status der Klasse](klassen.md#status) auf **Anmeldungen möglich**.
+4. Prüfe oder verbuche die Zahlung der betroffenen Meldungen und kontrolliere ihren Status.
+5. Stelle Meldezeitraum und Status der Klasse wieder zurück.
+
+In der Zwischenzeit können Segler wieder online melden. Erledige die Schritte deshalb direkt nacheinander und sieh danach nach, ob neue Meldungen dazugekommen sind.
+
+Stehen **alle** Meldungen auf „Nicht komplett“, ist bei der Klasse vermutlich **Verpflichtende Zahlung** gesetzt, obwohl ihr Überweisung oder Barzahlung anbietet.
 
 ## Boot einchecken
 
