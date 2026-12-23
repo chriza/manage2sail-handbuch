@@ -4,7 +4,7 @@
 
 Einen Vereinszugang kannst du nicht selbst anlegen. **Benutzerkonto erstellen** auf der Anmeldeseite ist für Segler gedacht.
 
-- **Dein Verein nutzt manage2sail schon:** Lass dir die Zugangsdaten von der Person geben, die den Vereinszugang verwaltet.
+- **Dein Verein nutzt manage2sail schon:** Lass dir von der Person, die den Vereinszugang verwaltet, einen [eigenen Zugang](benutzer.md#benutzer-anlegen) anlegen.
 - **Dein Verein ist neu:** Öffne das [Supportformular](https://support.manage2sail.com/SupportForm/ChooseIssue?countrycode=GER) und wähle **I organize events and want to join manage2sail**.
 
 ## Veranstaltung auswählen
@@ -27,6 +27,8 @@ Hinter vielen Feldern steht ein Fragezeichen mit einer kurzen Erklärung.
     Änderungen gelten erst, wenn du auf **Speichern** klickst.
 
 ## Nützliche Tools
+
+Die wichtigsten sind unter [Werkzeuge](werkzeuge.md) beschrieben.
 
 | Tool | Wofür |
 | --- | --- |

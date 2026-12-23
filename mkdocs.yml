@@ -74,11 +74,16 @@ nav:
   - Für Veranstalter:
       - veranstalter/index.md
       - Zugang und Oberfläche: veranstalter/zugang.md
+      - Vereinsprofil und Benutzer: veranstalter/benutzer.md
       - Veranstaltung anlegen: veranstalter/regatta-anlegen.md
       - Klassen: veranstalter/klassen.md
       - Gebühren und Artikel: veranstalter/gebuehren.md
       - Meldungen und Check-in: veranstalter/check-in.md
+      - Werkzeuge: veranstalter/werkzeuge.md
       - Übergabe an das ORM: veranstalter/orm.md
+      - Wettfahrten und Ergebnisse: veranstalter/wertung.md
+      - Besondere Wertungen: veranstalter/sonderwertungen.md
+      - Bekanntmachungen und Jury: veranstalter/bekanntmachungen.md
   - Hilfe:
       - Hilfe und Support: hilfe.md
       - Glossar: glossar.md

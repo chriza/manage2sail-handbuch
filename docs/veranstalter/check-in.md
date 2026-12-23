@@ -70,11 +70,11 @@ Meldungen lassen sich nicht löschen.
 
 | Schaltfläche | Empfänger |
 | --- | --- |
-| **Generelle eMail versenden** | alle Meldungen |
+| **Generelle eMail versenden** | Meldungen, die der aktuelle Filter in der Liste zeigt |
 | **E-Mail an die selbst registrierten Teams senden** | Personen, die mit eigenem Konto gemeldet haben. Nur sie können ihre Meldung auch selbst bearbeiten. |
 | **Eine E-Mail an die vom Club registrierten Teams verschicken** | Steuerleute der vom Verein erfassten Teams, nicht die Crew |
 
-Du kannst auswählen, ob Registrator, Steuerleute, Crew oder Trainer die Nachricht bekommen. **Registrator** ist die Person, die gemeldet hat. Prüfe vor dem Absenden mit **Zeige Empfänger**, wer angeschrieben wird.
+Du kannst auswählen, ob Registrator, Steuerleute, Crew oder Trainer die Nachricht bekommen. **Registrator** ist die Person, die gemeldet hat. manage2sail speichert verschickte E-Mails nicht. Schicke dir bei Bedarf selbst eine Kopie. Prüfe vor dem Absenden mit **Zeige Empfänger**, wer angeschrieben wird.
 
 Nutzt ihr die [SailorApp](../segler/sailorapp.md), verschickst du hier auch deren Zugangsdaten. Dafür gibt es fertige Textbausteine. **Use Jury Terminal Template Email** fügt eine Mustermail ein und **löscht dabei den Text, den du schon geschrieben hast**.
 

@@ -30,6 +30,7 @@ Auch hier erklärt das **?** neben den Feldern die Bedeutung.
 
 - **Wertungsoptionen:** **Einheitsklasse** oder ein Vergütungssystem wie Yardstick, ORC oder IRC. Bei einer Einheitsklasse wählst du danach unter **Klasse** die Bootsklasse aus der Liste.
 - **Zusätzliche Handicap-Wertung:** ein zweiter Rennwert, wenn ihr nach zwei Systemen werten wollt
+- **Name:** ersetzt den Klassennamen in allen Listen. So kannst du dieselbe Klasse mehrfach anlegen, zum Beispiel „Optimist A“ und „Optimist B“.
 - **Geschlecht:** offen, Männer, weiblich oder gemischt
 - **Abweichende Daten:** nur nötig, wenn für die Klasse andere Tage oder Meldetage gelten als für die Veranstaltung
 - **Ist Seminar:** für „Klassen“ ohne Wertung, zum Beispiel ein Seminar oder Training

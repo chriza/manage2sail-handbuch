@@ -5,6 +5,7 @@ Arbeite die Schritte der Reihe nach ab. Die Veranstaltung im PORTAL soll genau d
 ## Checkliste
 
 - [ ] [Vereinszugang zum PORTAL](zugang.md) vorhanden
+- [ ] [Benutzer und Rechte](benutzer.md) für Regattabüro, Auswertung und Jury eingerichtet
 - [ ] Ausschreibung fertig
 - [ ] [Veranstaltung angelegt](regatta-anlegen.md): Termin, Meldezeitraum, Ort, Dokumente, Zahlungsarten
 - [ ] [Klassen angelegt](klassen.md) und Pflichtfelder festgelegt
@@ -14,5 +15,5 @@ Arbeite die Schritte der Reihe nach ab. Die Veranstaltung im PORTAL soll genau d
 - [ ] Status der Klassen auf **Anmeldungen möglich** gesetzt
 - [ ] [Meldungen geprüft, Check-in](check-in.md) durchgeführt
 - [ ] [Meldungen an das ORM übergeben](orm.md)
-
-Die Auswertung im ORM ist noch nicht Teil dieses Handbuchs; beschrieben ist nur die Übergabe.
+- [ ] [Klassen im ORM eingerichtet](wertung.md#klasse-einrichten): Wettfahrten, Streicher, Listen
+- [ ] [Ergebnisse eingegeben und veröffentlicht](wertung.md)

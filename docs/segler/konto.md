@@ -26,6 +26,10 @@ Im Profil hinterlegst du deine Stammdaten, zum Beispiel Name, Geburtsdatum, Adre
 - Halte die Angaben aktuell, besonders Verein und Kontaktdaten.
 - Speichere nach jeder Änderung.
 
+## Klassenvereinigung angeben
+
+Im Profil kannst du deine Mitgliedschaft in einer Klassenvereinigung angeben. Die Vereinigung muss sie bestätigen. Das ist zum Beispiel für die Rangliste wichtig, wenn sie dort mit manage2sail geführt wird.
+
 ## Was ist öffentlich?
 
 Öffentlich sind die Angaben, die in Melde- und Ergebnislisten stehen. Welche das sind, entscheidet der veranstaltende Verein. Deine übrigen Daten sehen der Betreiber und die Vereine, bei denen du meldest; Klassenvereinigungen können Daten für Ranglisten erhalten. Einzelheiten stehen in der [Datenschutzerklärung von manage2sail](https://portal.manage2sail.com/de-DE/PrivacyNotice).

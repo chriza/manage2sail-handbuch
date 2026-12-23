@@ -14,12 +14,15 @@ Lies vor dem Melden die Ausschreibung: Dort stehen Meldeschluss, Meldegeld und d
 2. Öffne die Regatta über das Menü **Regatten** und die Suche.
 3. Wähle die Klasse, in der du starten möchtest.
 4. Trage die Bootsdaten ein, vor allem die Segelnummer. Bei Yardstick- und anderen Vergütungsregatten gehört der Rennwert dazu.
-5. Füge deine Crew hinzu.
+5. Füge deine Crew hinzu. Personen, die du schon einmal eingetragen hast, kannst du auswählen. Ein rotes Ausrufezeichen zeigt, dass Pflichtangaben fehlen.
 6. Gib einen Sicherheitskontakt an, also jemanden an Land, den die Regattaleitung im Notfall erreicht.
 7. Bestelle bei Bedarf Zusatzartikel wie Essen oder Stellplatz, falls der Verein welche anbietet.
 8. Prüfe die Zusammenfassung mit dem Meldegeld und sende die Meldung ab.
 
 Welche Felder Pflicht sind, legt der Verein für jede Klasse fest. Die Formulare sehen deshalb nicht bei jeder Regatta gleich aus.
+
+!!! tip "Dein Verein steht nicht in der Liste?"
+    Schalte das Feld um und gib den Namen selbst ein. So kannst du auch zwei Vereine eintragen.
 
 Der DSV zeigt den Ablauf im Video: [Zu einer Klassenregatta melden](https://www.youtube.com/watch?v=2eXKkX4m-cw) (YouTube).
 

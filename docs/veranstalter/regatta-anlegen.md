@@ -39,7 +39,10 @@
 | **Hide registration button** | blendet den gelben Meldeknopf der Veranstaltung aus, zum Beispiel wenn für einzelne Klassen auf einer anderen Website gemeldet wird |
 | **Note Change Notification Email** | An diese Adresse geht eine E-Mail, sobald jemand die Notiz in seiner Meldung ändert. Das gilt für alle Klassen; für einzelne Klassen trägst du die Adresse bei der Klasse ein. |
 
-Weiter unten folgen Veranstaltungsort mit **Revier** und **GPS**, mitorganisierende Vereine und Kontaktdaten. Eine Regatta mit **mitorganisierendem Verein** erscheint auch auf dessen Seite. An die **Support E-Mail** gehen Fragen der Teilnehmer. Bleibt sie leer, gehen sie an die allgemeine Adresse der Veranstaltung oder des Vereins.
+Weiter unten folgen Veranstaltungsort mit Nation, **Revier** und **GPS**, mitorganisierende Vereine und Kontaktdaten. Eine Regatta mit **mitorganisierendem Verein** erscheint auch auf dessen Seite. An die **Support E-Mail** gehen Fragen der Teilnehmer. Bleibt sie leer, gehen sie an die allgemeine Adresse der Veranstaltung oder des Vereins.
+
+!!! warning "Nation und GPS"
+    Ohne Nation wird die Veranstaltung im INFO nicht unter dem Land gefunden. GPS-Koordinaten trägst du in der Reihenfolge **Breite, Länge** ein.
 
 ### Noch nicht zu sehen?
 
