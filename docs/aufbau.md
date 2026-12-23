@@ -19,4 +19,11 @@ manage2sail besteht aus mehreren Bereichen mit eigenen Adressen. Wer weiß, welc
 !!! tip "Merksatz"
     PORTAL = Ausschreibung, ORM = Segelanweisungen, INFO = was die Öffentlichkeit sieht.
 
-Änderungen im PORTAL erscheinen nicht von selbst im ORM. Sie müssen [synchronisiert](veranstalter/orm.md) werden.
+## Warum Änderungen nicht sofort überall ankommen
+
+INFO, PORTAL, ORM und CAM laufen auf eigenen Servern, zwischen denen die Daten abgeglichen werden. Deshalb erscheint nicht alles sofort überall:
+
+- **Neue Veranstaltungen:** Es kann bis zu 30 Minuten dauern, bis eine sichtbar geschaltete Veranstaltung in der Übersicht im INFO und im ORM erscheint.
+- **Meldungen:** Sie kommen erst in die Auswertung, wenn du sie im ORM [synchronisierst](veranstalter/orm.md).
+
+Fehlt eine neue Veranstaltung, warte den Abgleich ab. Lege sie nicht noch einmal an, denn löschen lässt sie sich nicht.

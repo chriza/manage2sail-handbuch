@@ -12,6 +12,15 @@ Das [ORM](https://orm.manage2sail.com/) ist der Bereich für Wettfahrten, Wertun
 !!! danger "Echte Ergebnisse nur im Production ORM"
     Ergebnisse aus dem Shadow-Test lassen sich nicht übernehmen.
 
+## Die Regatta fehlt im ORM
+
+Eine neue Veranstaltung erscheint nicht sofort im ORM, denn PORTAL und ORM laufen auf [eigenen Servern](../aufbau.md#warum-anderungen-nicht-sofort-uberall-ankommen).
+
+1. Prüfe im PORTAL, ob **Sichtbar im INFO** angehakt und gespeichert ist.
+2. Warte bis zu 30 Minuten und lade die Liste im ORM neu.
+
+Übertrage die Daten deshalb nicht erst am Morgen der Regatta zum ersten Mal.
+
 ## Meldungen übertragen
 
 1. Prüfe im PORTAL, ob die Boote alle Punkte erfüllen, die unter [**Syncronisieren ins ORM**](regatta-anlegen.md#prufung-der-meldungen) gewählt sind.

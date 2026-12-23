@@ -21,8 +21,19 @@ Vergleiche die Beträge zum Schluss mit der Ausschreibung.
 
 ## Regatta-Artikel
 
-Unter **Veranstaltung → Regatta-Artikel** bietest du Zusätzliches an, zum Beispiel Essen, Shirts oder Stellplätze. Klicke auf **Neuer Verkaufsartikel** und trage Name, Preis und Mehrwertsteuer ein. Artikel lassen sich auf Klassen beschränken und in der Menge begrenzen.
+Unter **Veranstaltung → Regatta-Artikel** bietest du Zusätzliches an, zum Beispiel Essen, Shirts oder Stellplätze. Klicke auf **Neuer Verkaufsartikel** und trage Name, Preis und Mehrwertsteuer ein. Artikel lassen sich auf Klassen beschränken und in der Menge begrenzen. Die **Artikelnummer** dient nur zum Sortieren der Liste.
 
-Segler bestellen die Artikel direkt mit der Meldung. In der Übersicht siehst du, wie viele bestellt, bezahlt und ausgeliefert sind.
+Segler bestellen die Artikel direkt mit der Meldung. Die Übersicht zeigt je Artikel:
+
+| Spalte | Bedeutung |
+| --- | --- |
+| **Maximum** | höchste Anzahl pro Bestellung |
+| **Bestellt**, **Bezahlt** | bestellte und bereits bezahlte Artikel |
+| **Ausgeliefert** | vom Verein als geliefert markiert |
+| **Limit** | insgesamt verfügbare Anzahl |
+| **Kontostand** | Limit abzüglich der bezahlten Artikel |
+
+!!! warning "Offene Bestellungen zählen beim Kontostand nicht mit"
+    Bestellte, aber noch nicht bezahlte Artikel sind im **Kontostand** nicht abgezogen. Vergleiche bei knappen Artikeln auch die Spalte **Bestellt**.
 
 Ist etwas im Meldegeld enthalten, etwa das Essen für die Crew, schreibe das in den Artikel. Sonst wird es leicht doppelt bestellt.

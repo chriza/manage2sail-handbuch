@@ -18,32 +18,43 @@
 !!! tip "Jedes Jahr dieselbe Regatta?"
     Mit **Tools → Kopiere Veranstaltung** übernimmst du eine frühere Veranstaltung. Prüfe danach alle Termine, Gebühren und Dokumente.
 
+!!! tip "Hilfe direkt am Feld"
+    Neben vielen Feldern steht ein **?**. Fahre mit der Maus darüber, dann erscheint eine kurze Erklärung. Einige davon gibt es nur auf Englisch. Die wichtigsten sind hier eingearbeitet.
+
 ## Grunddaten
 
 | Feld | Bedeutung |
 | --- | --- |
 | **Name** | Name, wie er in der Ausschreibung steht |
 | **Alternative Bezeichnung** | weiterer Name, unter dem Segler die Veranstaltung bei der Suche finden |
-| **Ersatz für Info** | Kurzname für den Link zur Veranstaltung, ohne Leerzeichen und Umlaute |
+| **Ersatz für Info** | Kurzname, der im Link zur Veranstaltung statt der langen ID steht, ohne Leerzeichen und Umlaute |
 | **Veranstaltungstage** | erster und letzter Tag |
 | **Meldezeitraum** | in dieser Zeit können Segler online melden |
-| **Sichtbar im INFO** | macht die Veranstaltung öffentlich |
+| **Zeitzone** | damit das INFO die Zeiten in Ortszeit anzeigt |
+| **Sichtbar im INFO** | macht die Veranstaltung öffentlich; [bis zu 30 Minuten Verzögerung](#noch-nicht-zu-sehen) |
 | **Interne Veranstaltung** | nicht öffentlich sichtbar, Segler können aber über ihr Konto melden |
-| **Meldungsimport aktiviert** | nur nötig, wenn ihr Meldungen aus Excel übernehmt |
+| **Meldungsimport aktiviert** | nur nötig, wenn ihr Meldungen über die Excel-Vorlage übernehmt |
+| **XRR Import aktiviert** | Schnittstelle zu World Sailing. Dafür müssen auch bei den Klassen die Felder für World Sailing (WS) aktiviert sein. |
+| **Spotlight** | hebt die Veranstaltung innerhalb des Verbands hervor. Auf der Startseite des INFO können das nur Administratoren. |
+| **Hide registration button** | blendet den gelben Meldeknopf der Veranstaltung aus, zum Beispiel wenn für einzelne Klassen auf einer anderen Website gemeldet wird |
+| **Note Change Notification Email** | An diese Adresse geht eine E-Mail, sobald jemand die Notiz in seiner Meldung ändert. Das gilt für alle Klassen; für einzelne Klassen trägst du die Adresse bei der Klasse ein. |
 
-Weiter unten folgen Veranstaltungsort mit **Revier** und **GPS**, mitorganisierende Vereine und Kontaktdaten. An die **Support E-Mail** gehen Fragen der Teilnehmer. Bleibt sie leer, gehen sie an die allgemeine Adresse der Veranstaltung oder des Vereins.
+Weiter unten folgen Veranstaltungsort mit **Revier** und **GPS**, mitorganisierende Vereine und Kontaktdaten. Eine Regatta mit **mitorganisierendem Verein** erscheint auch auf dessen Seite. An die **Support E-Mail** gehen Fragen der Teilnehmer. Bleibt sie leer, gehen sie an die allgemeine Adresse der Veranstaltung oder des Vereins.
 
-!!! note "Noch nicht in der Übersicht?"
-    Bis eine sichtbar geschaltete Veranstaltung in der Übersicht erscheint, können 30 Minuten vergehen.
+### Noch nicht zu sehen?
+
+Bis eine sichtbar geschaltete Veranstaltung in der Übersicht im INFO und im ORM erscheint, können 30 Minuten vergehen. Beide laufen auf [eigenen Servern](../aufbau.md#warum-anderungen-nicht-sofort-uberall-ankommen), die ihre Daten erst abgleichen müssen. Plane das ein und schalte die Veranstaltung nicht erst kurz vor dem Termin sichtbar.
+
+### Meldeschluss und Nachmeldungen
 
 Enden die Online-Meldungen später als der Meldeschluss der Ausschreibung, etwa für Nachmeldungen, trägst du beim Meldezeitraum das spätere Datum ein. Den höheren Preis regelst du über die [Gebühren](gebuehren.md).
 
 ## Dokumente und Logos
 
 - **Dokumente:** Ausschreibung, Segelanweisungen und weitere Unterlagen lädst du mit **Neues Dokument hinzufügen** hoch. Sie stehen dann im INFO zum Herunterladen.
-- **Sponsoren:** Logos mit Link für die Veranstaltungsseite.
+- **Sponsoren:** Logos mit Link für die Veranstaltungsseite. Die **Gruppe** bestimmt, wo das Logo im INFO steht.
 - **Rechtliche Hinweise:** Datenschutz-Info, Haftungsbeschränkung und Text für den ausgedruckten Haftungsausschluss (Disclaimer). Mit **Kopie vom Club Profil** übernimmst du die Texte eures Vereins.
-- **ORM PDF Ausgaben:** Logos für die Listen aus dem ORM.
+- **ORM PDF Ausgaben:** Logos für die PDF-Listen aus dem ORM. Ohne eigenes Logo wird das Vereinslogo verwendet. Lade hier nur etwas hoch, wenn es für diese Veranstaltung nicht passt.
 
 Die **Haftungsbeschränkung** ist ein Pflichtfeld. Segler müssen ihr zustimmen, bevor sie melden können.
 
@@ -51,8 +62,11 @@ Die **Haftungsbeschränkung** ist ein Pflichtfeld. Segler müssen ihr zustimmen,
 
 - **Zahlungen akzeptiert von:** Auswahl aus den Zahlungsarten, die im Vereinsprofil hinterlegt sind, zum Beispiel Überweisung, PayPal oder Barzahlung. Mit **Nur Club/Verein** steht eine Zahlungsart nur euch beim Check-in zur Verfügung, nicht den Seglern.
 - **Überweisungsinformationen:** Bankverbindung für die Segler, Pflichtfeld bei Zahlung per Überweisung
+- **Spezifische PayPal eMail:** nur nötig, wenn das Geld an ein anderes PayPal-Konto gehen soll als im Vereinsprofil hinterlegt
 - **Zahlungsziel:** Frist in Tagen
+- **Standard Mehrwertsteuer:** Vorgabe für neue Artikel
 - **Rechnungskürzel:** Vorsatz für die Rechnungsnummern, zum Beispiel `KW2014` für die Kieler Woche 2014. Pflichtfeld, höchstens 10 Buchstaben und Ziffern ohne Leerzeichen und Umlaute
+- **Code für die Buchhaltung:** Buchungscode, mit dem ihr Zahlungen im Onlinebanking zuordnen könnt. Die **Veranstaltungsnummer** ist ein Teil davon.
 - **Rechnungstext:** Text auf der gedruckten Rechnung
 
 ## In Bezug auf das Team
@@ -64,7 +78,7 @@ Hier legst du fest, was beim Check-in geprüft wird. Die Tabelle hat zwei Spalte
 - **Prüfung der Meldung nach:** Diese Punkte müssen erfüllt sein, damit eine Meldung als angenommen gilt.
 - **Syncronisieren ins ORM:** Diese Punkte müssen erfüllt sein, damit ein Boot an die Auswertung übergeben wird.
 
-Zur Auswahl stehen **Status - OK**, **Bezahl-Status**, **Versichert**, **Disclaimer**, **Vermessungstatus**, **Lizenz** und drei eigene Punkte, zum Beispiel für das Einverständnis der Eltern.
+Zur Auswahl stehen **Status - OK**, **Bezahl-Status**, **Versichert**, **Disclaimer**, **Vermessungstatus**, **Lizenz** und drei eigene Punkte, die du selbst benennst, zum Beispiel für das Einverständnis der Eltern.
 
 Bei einer neuen Veranstaltung können mehrere Punkte schon angehakt sein, auch für das ORM. Entferne, was ihr nicht prüft, sonst bleiben Boote beim Check-in hängen.
 
@@ -73,7 +87,7 @@ Bei einer neuen Veranstaltung können mehrere Punkte schon angehakt sein, auch f
 
 ### Sailor App
 
-Mit **Ist zulässig** gibst du die [SailorApp](../segler/sailorapp.md) für die Teilnehmer frei.
+Mit **Ist zulässig** gibst du die [SailorApp](../segler/sailorapp.md) für die Teilnehmer frei. Für einzelne [Klassen](klassen.md#einstellungen-fur-die-meldungen) kannst du sie wieder abschalten.
 
 ### Nationen mit eigenen Segler-IDs
 
@@ -81,7 +95,7 @@ Wähle nur Länder aus, deren nationale Segler-ID ihr wirklich braucht. Sie wird
 
 ## Check-in Einstellungen
 
-- **Info-Dokumente zur Meldung aktivieren:** Segler laden Check-in-Bericht, Disclaimer und Laufzettel vorab aus ihrem Konto herunter und bringen sie unterschrieben mit.
+- **Info-Dokumente zur Meldung aktivieren:** Segler laden Check-in-Bericht, Disclaimer und Laufzettel vorab aus ihrem Konto herunter und bringen sie unterschrieben mit. Auf Check-in-Bericht und Disclaimer steht ein QR-Code. Er zeigt beim Einchecken, ob sich die Daten seit dem Ausdruck geändert haben. Der Laufzettel listet auf, was für eine gültige Meldung zu erledigen ist.
 - **On-Site Self Check-In:** Segler checken vor Ort selbst ein, per QR-Code oder NFC-Chip an einem PC oder Tablet.
 - **Online Self Check-In:** Segler checken im PORTAL über ihr Konto ein.
 

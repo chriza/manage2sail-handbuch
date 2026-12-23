@@ -4,7 +4,7 @@ Unter **Check-in** verwaltest du alle Meldungen, vom Meldebeginn bis zur Regatta
 
 ## Meldung finden
 
-Nutze das Suchfeld oder filtere nach Klasse, Bezahlkategorie, Nation, Geschlecht und Status. Voreingestellt ist **Nur aktive**. Zurückgewiesene Meldungen siehst du erst, wenn du den Status umstellst.
+Nutze das Suchfeld oder filtere nach Klasse, Bezahlkategorie, Nation, Geschlecht und Status. Voreingestellt ist **Nur aktive**, also gemeldete, ausstehende und eingecheckte Boote. Zurückgewiesene Meldungen siehst du erst, wenn du den Status umstellst.
 
 | Status | Bedeutung |
 | --- | --- |
@@ -71,16 +71,16 @@ Meldungen lassen sich nicht löschen.
 | Schaltfläche | Empfänger |
 | --- | --- |
 | **Generelle eMail versenden** | alle Meldungen |
-| **E-Mail an die selbst registrierten Teams senden** | Teams, die selbst gemeldet haben |
-| **Eine E-Mail an die vom Club registrierten Teams verschicken** | vom Verein erfasste Teams |
+| **E-Mail an die selbst registrierten Teams senden** | Personen, die mit eigenem Konto gemeldet haben. Nur sie können ihre Meldung auch selbst bearbeiten. |
+| **Eine E-Mail an die vom Club registrierten Teams verschicken** | Steuerleute der vom Verein erfassten Teams, nicht die Crew |
 
 Du kannst auswählen, ob Registrator, Steuerleute, Crew oder Trainer die Nachricht bekommen. **Registrator** ist die Person, die gemeldet hat. Prüfe vor dem Absenden mit **Zeige Empfänger**, wer angeschrieben wird.
 
-Nutzt ihr die [SailorApp](../segler/sailorapp.md), verschickst du hier auch deren Zugangsdaten. Dafür gibt es fertige Textbausteine.
+Nutzt ihr die [SailorApp](../segler/sailorapp.md), verschickst du hier auch deren Zugangsdaten. Dafür gibt es fertige Textbausteine. **Use Jury Terminal Template Email** fügt eine Mustermail ein und **löscht dabei den Text, den du schon geschrieben hast**.
 
 ## Listen und Berichte
 
-Über den Meldungen findest du unter anderem **Meldeliste**, **Checkin-Liste**, **Crew-Liste**, **Bericht Regattaartikel** und **Bericht Kontakdaten**. Für die Meldeliste musst du vorher eine Klasse im Filter wählen.
+Über den Meldungen findest du unter anderem **Meldeliste**, **Checkin-Liste**, **Crew-Liste**, **Bericht Regattaartikel** und **Bericht Kontakdaten**. Für die Meldeliste musst du vorher eine Klasse im Filter wählen. Bei vielen Meldungen kann ein Bericht bis zu einer Minute brauchen.
 
 !!! warning "Personenbezogene Daten"
     Crew- und Kontaktlisten gehören nicht ans Schwarze Brett. Vernichte Ausdrucke nach der Regatta.

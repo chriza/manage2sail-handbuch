@@ -26,7 +26,10 @@ Der Status bestimmt, ob Segler melden können. Mit **Status ändern** in der Kla
 
 ## Basisdaten
 
+Auch hier erklärt das **?** neben den Feldern die Bedeutung.
+
 - **Wertungsoptionen:** **Einheitsklasse** oder ein Vergütungssystem wie Yardstick, ORC oder IRC. Bei einer Einheitsklasse wählst du danach unter **Klasse** die Bootsklasse aus der Liste.
+- **Zusätzliche Handicap-Wertung:** ein zweiter Rennwert, wenn ihr nach zwei Systemen werten wollt
 - **Geschlecht:** offen, Männer, weiblich oder gemischt
 - **Abweichende Daten:** nur nötig, wenn für die Klasse andere Tage oder Meldetage gelten als für die Veranstaltung
 - **Ist Seminar:** für „Klassen“ ohne Wertung, zum Beispiel ein Seminar oder Training
@@ -36,7 +39,11 @@ Der Status bestimmt, ob Segler melden können. Mit **Status ändern** in der Kla
 - **Minimale / Maximale Anzahl von Seglern** pro Boot. Bei Einheitsklassen ist das vorausgefüllt.
 - **Weiche Obergrenze:** erwartete Zahl der Meldungen. Weitere Meldungen bleiben möglich und erscheinen in der Liste unterhalb einer Linie.
 - **Notfallkontakttyp:** ein Kontakt für das Team, für jedes Crewmitglied oder beides
-- **Verpflichtende Zahlung:** Segler müssen bei der Meldung online bezahlen.
+- **Verpflichtende Zahlung:** Das Boot ist erst gemeldet, wenn bezahlt wurde.
+- **Is Invitational:** Einladungsregatta. Segler können nicht selbst melden. Ihr legt die Meldung an und übertragt sie über die E-Mail-Adresse an das Konto des Seglers.
+- **Ext. Registration URL:** Adresse, wenn für die Klasse auf einer anderen Website gemeldet wird. Die Meldeknöpfe führen dann dorthin, und zwar **unabhängig vom Status der Klasse**. Sie verschwinden erst nach Ende des Meldezeitraums.
+- **Deaktiviere die Sailor App:** schaltet die SailorApp nur für diese Klasse ab.
+- **Team- / Club-Name anstatt Segel Nr. wählen:** für Mannschaftsregatten wie die Liga, bei denen ein Boot einen Verein oder ein Land vertritt. **Eigene Team-Flagge zulassen** erlaubt dazu eine eigene Flagge.
 
 ## Pflichtfelder festlegen
 
@@ -55,11 +62,17 @@ In der **Benutzerkonfiguration** bestimmst du für jedes Feld, ob es abgefragt w
 
 Voreingestellt sind Angaben wie Geburtstag, Geschlecht und Verein auf **Sichtbar**, medizinische Angaben und Passnummer auf **Nicht sichtbar**. Gehe die Liste trotzdem einmal durch.
 
-Mit der **Notiz des Anmelders** fragst du etwas Zusätzliches ab. Den Hinweistext dazu gibst du selbst vor. Unter **Platzierung der Notiz** musst du wählen, an welcher Stelle des Meldeformulars sie erscheint.
+Mit der **Notiz des Anmelders** fragst du etwas Zusätzliches ab. Den Hinweistext dazu gibst du selbst vor, etwa die Frage nach der Shirtgröße oder den Link zur Terminbuchung für die Vermessung. Unter **Platzierung der Notiz** musst du wählen, an welcher Stelle des Meldeformulars sie erscheint. Geht es um das Boot, passt der Schritt **Boote**.
+
+Den **Confirmation E-Mail Free Text** hängt manage2sail an die Bestätigungsmail der Meldung an.
+
+!!! note "National ID lässt sich nicht einstellen?"
+    Wähle zuerst in den Veranstaltungsdetails unter [In Bezug auf das Team](regatta-anlegen.md#nationen-mit-eigenen-segler-ids) mindestens eine Nation aus.
 
 ## Anzeige im INFO
 
 - **Nicht im INFO anzeigen** blendet die Klasse öffentlich aus.
+- **Order by 'paid status', then Date on INFO** zeigt die Meldungen nach Bezahlstatus sortiert und danach nach Meldedatum.
 - Boote mit offener Zahlung kannst du zeigen, markieren oder ausblenden.
 - Den Geburtstag der Teilnehmer solltest du nicht anzeigen lassen.
 
