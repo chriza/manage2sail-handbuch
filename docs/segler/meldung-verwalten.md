@@ -3,7 +3,7 @@
 Du verwaltest deine Meldung im [PORTAL](https://portal.manage2sail.com/de-DE/login/signin) mit dem Konto, mit dem du gemeldet hast.
 
 1. Klicke auf der Startseite unter **Meine nächsten Veranstaltungen** bei der Regatta auf **Zeige**.
-2. Klicke unter **Meine Anmeldungen** auf **Bearbeiten**. Weitere Möglichkeiten stehen unter **Mehr / Rechnung**.
+2. Klicke unter **Meine Anmeldungen** auf **Bearbeiten**. Unter **Mehr / Rechnung** lädst du die Rechnung herunter oder ziehst die Meldung mit **Abbrechen/zurücknehmen** zurück.
 
 [![Startseite im PORTAL mit der gemeldeten Regatta und der Schaltfläche Zeige](../bilder/segler-start.png){ .bildschirm width=860 height=226 loading=lazy }](../bilder/segler-start.png)
 
@@ -27,6 +27,8 @@ Wende dich an den veranstaltenden Verein. Er kann Meldungen beim Check-in bearbe
 ## Check-in vorbereiten
 
 Manche Vereine bieten einen Online-Check-in an und verschicken dazu eine E-Mail mit einem Link zur Meldung. Darüber kannst du Angaben schon zu Hause prüfen und Formulare ausdrucken.
+
+Unter **Meine Anmeldungen** kannst du außerdem den **Checkin Bericht** und den **Laufzettel** ausdrucken. Hast du die Meldung danach geändert, drucke sie neu aus.
 
 Je nach Regatta prüft der Verein:
 

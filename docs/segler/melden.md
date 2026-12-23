@@ -51,7 +51,7 @@ Gib eine Person an Land an, die im Notfall erreichbar ist. Sie soll die Daten al
 
 [![Schritt Kontakte mit Vorname, Nachname, Mobiltelefon, Festnetz und eMail der Notfall-Kontaktperson](../bilder/melden-kontakt.png){ .bildschirm width=825 height=548 loading=lazy }](../bilder/melden-kontakt.png)
 
-Im Test war das Formular leer, obwohl im Profil ein Notfallkontakt hinterlegt war. Trage ihn dann noch einmal ein.
+Verlass dich nicht darauf, dass der Notfallkontakt aus deinem Profil hier schon steht. Ist das Formular leer, trage ihn noch einmal ein.
 
 ### 3. Boot
 
@@ -69,17 +69,38 @@ manage2sail zeigt alle erfassten Daten. Prüfe sie und klicke auf **Ich bestäti
 
 [![Schritt Bestätigung der Dateneingabe mit den Schaltflächen Anmeldung abbrechen und Ich bestätige](../bilder/melden-bestaetigung.png){ .bildschirm width=825 height=226 loading=lazy }](../bilder/melden-bestaetigung.png)
 
-### 5. Bestellung und Zahlung
+### 5. Bestellung
 
-Nach der Bestätigung folgen die Schritte **Bestellung** und **Zahlung**. Unter **Bestellung** siehst du das Meldegeld. Bietet der Verein Artikel wie Essen oder Stellplätze an, bestellst du sie ebenfalls dort. Unter **Zahlung** wählst du, wie du bezahlst.
+Nach der Bestätigung siehst du das Meldegeld. Bietet der Verein Artikel an, stehen sie unter **Weitere Artikel**. Das können auch kostenlose sein, zum Beispiel ein Eventshirt.
 
-Ist die Meldung kostenlos, endet sie nach **Bestellung** mit **Weiter**.
+1. Setze bei jedem gewünschten Artikel das Häkchen.
+2. Wähle die **Menge**.
+3. Prüfe die Gesamtsumme und klicke auf **Weiter**.
+
+[![Schritt Bestellung: 60 Euro Meldegeld, zwei kostenlose Eventshirts und zwei Regatta-Essen zu 25 Euro, zusammen 110 Euro](../bilder/melden-bestellung.png){ .bildschirm width=825 height=594 loading=lazy }](../bilder/melden-bestellung.png)
+
+Kreuze auch kostenlose Artikel an. Sonst weiß der Verein nicht, dass du sie möchtest.
+
+Kostet die Meldung nichts, ist sie nach diesem Schritt abgeschlossen.
+
+### 6. Zahlung
+
+Wähle eine Zahlungsart und klicke auf **Beenden**. Bei **Überweisung** zeigt manage2sail die Bankverbindung des Vereins. Welche Zahlungsarten es gibt, legt der Verein fest.
+
+[![Schritt Zahlung mit Auswahl zwischen Bargeld und Überweisung, Gesamtsumme 110 Euro und Bankverbindung des Vereins](../bilder/melden-zahlung.png){ .bildschirm width=825 height=565 loading=lazy }](../bilder/melden-zahlung.png)
+
+!!! warning "Mit Beenden ist noch nichts bezahlt"
+    Bei Überweisung und Bargeld musst du das Geld selbst überweisen oder mitbringen. Bis der Verein die Zahlung eingetragen hat, steht deine Meldung als unbezahlt in der Übersicht.
 
 ### Geschafft?
 
-Deine Meldung steht jetzt auf der Regattaseite im PORTAL unter **Meine Anmeldungen**. Dort kannst du sie bearbeiten und Unterlagen für den Check-in ausdrucken.
+Deine Meldung steht jetzt auf der Regattaseite im PORTAL unter **Meine Anmeldungen**. In der Spalte **Bezahlt** steht **Kostenlos** oder bei offenem Betrag **Nein**.
 
-[![Meine Anmeldungen: H-Boot mit Steuermann, Datum, Bezahlstatus und der Schaltfläche Bearbeiten](../bilder/melden-fertig.png){ .bildschirm width=825 height=236 loading=lazy }](../bilder/melden-fertig.png)
+[![Meine Anmeldungen: eine kostenlose Meldung in Grün und eine unbezahlte in Orange, jeweils mit Bearbeiten und Mehr / Rechnung](../bilder/melden-fertig.png){ .bildschirm width=825 height=260 loading=lazy }](../bilder/melden-fertig.png)
+
+- **Bearbeiten:** Meldung ändern, zum Beispiel Crew nachtragen
+- **Mehr / Rechnung:** Rechnung herunterladen oder die Meldung mit **Abbrechen/zurücknehmen** zurückziehen
+- **Checkin Bericht** und **Laufzettel:** Unterlagen für den Check-in ausdrucken
 
 Mit **Eine weitere Anmeldung** meldest du ein zweites Boot in derselben Klasse.
 

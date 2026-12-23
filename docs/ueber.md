@@ -21,4 +21,4 @@ Bitte lade keine Screenshots mit Namen oder Kontaktdaten echter Teilnehmer hoch.
 
 - **Für Veranstalter:** Bezeichnungen und Hilfetexte im PORTAL wurden im Dezember 2026 mit Version 1.0.2.988 abgeglichen. Das Anlegen einer Veranstaltung, Klassen, Gebühren und Check-in wurden im Testsystem durchgespielt.
 - **ORM:** Menüs und Bezeichnungen wurden im Dezember 2026 mit Version 1.0.1972.0 abgeglichen. Die Abläufe beruhen auf älteren Unterlagen und sind noch nicht durchgespielt.
-- **Für Segler:** Startseite, Sprache, Profil und eine kostenlose Meldung wurden im Dezember 2026 im Testsystem mit Version 1.0.2.990 abgeglichen. Der übrige Teil beruht überwiegend auf den genannten Unterlagen und kann in der aktuellen Version anders aussehen.
+- **Für Segler:** Startseite, Sprache, Profil und das Melden mit Artikeln und Überweisung wurden im Dezember 2026 im Testsystem mit Version 1.0.2.990 abgeglichen. Der übrige Teil beruht überwiegend auf den genannten Unterlagen und kann in der aktuellen Version anders aussehen.

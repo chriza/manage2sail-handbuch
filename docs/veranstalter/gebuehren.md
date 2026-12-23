@@ -19,13 +19,23 @@ Unter **Die Gebühr ist für** wählst du, ob der Betrag einmal für das Boot (*
     2. Füge im Reiter **Datum** den 1. Mai hinzu.
     3. Trage im Reiter **Gebühren** für den Zeitraum bis 1. Mai 50 € und für den bis 20. Mai 75 € ein.
 
-Vergleiche die Beträge mit der Ausschreibung, **bevor** du Meldungen freigibst. Eine Gebühr, mit der schon gemeldet wurde, lässt sich möglicherweise nicht mehr ändern oder löschen.
+Vergleiche die Beträge mit der Ausschreibung, **bevor** du Meldungen freigibst. Eine Gebühr, mit der schon gemeldet wurde, lässt sich möglicherweise nicht mehr ändern oder löschen. Trägst du eine Gebühr erst später ein, gilt sie nur für neue Meldungen; frühere bleiben kostenlos.
 
 ## Regatta-Artikel
 
 Unter **Veranstaltung → Regatta-Artikel** bietest du Zusätzliches an, zum Beispiel Essen, Shirts oder Stellplätze. Klicke auf **Neuer Verkaufsartikel** und trage Name, Preis und Mehrwertsteuer ein. Artikel lassen sich auf Klassen beschränken und in der Menge begrenzen. Die **Artikelnummer** dient nur zum Sortieren der Liste.
 
-Segler bestellen die Artikel direkt mit der Meldung. Die Übersicht zeigt je Artikel:
+!!! example "Beispiel: kostenloses Shirt und bezahltes Essen"
+    | Artikel | Preis | Maximale Anzahl pro Bestellung | Wozu |
+    | --- | --- | --- | --- |
+    | Eventshirt (kostenlos) | 0 € | 3, also eines je Person an Bord | Du weißt, wie viele Shirts du brauchst. |
+    | Regatta-Essen für Begleitpersonen | 25 € | 6 | Das Essen der Crew steckt im Meldegeld, Gäste zahlen extra. |
+
+    Ein Feld für Größen gibt es bei Artikeln nicht. Lege dafür je Größe einen Artikel an oder frage die Größe über die [Notiz des Anmelders](klassen.md) ab.
+
+[![Liste der Regatta-Artikel mit kostenlosem Eventshirt und Regatta-Essen für Begleitpersonen zu 25 Euro](../bilder/portal-artikel.png){ .bildschirm width=1010 height=333 loading=lazy }](../bilder/portal-artikel.png)
+
+Segler bestellen die Artikel direkt mit der Meldung. Dort zeigt die Spalte **Bestand** die höchste Anzahl, die sie bestellen können. Die Übersicht zeigt je Artikel:
 
 | Spalte | Bedeutung |
 | --- | --- |
